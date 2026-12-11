@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: miniskins\n"
 "Language-Team: Slovak\n"
 "Language: sk_SK\n"
-"PO-Revision-Date: 2026-11-27 12:37\n"
+"PO-Revision-Date: 2026-12-11 14:17\n"
 
 #: src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp:95
 msgctxt "ATLauncher::PackInstallTask|"
@@ -356,6 +356,11 @@ msgctxt "AccountListPage|"
 msgid "Add skin site account"
 msgstr ""
 
+#: src/launcher/ui/pages/global/AccountListPage.h:42
+msgctxt "AccountListPage|"
+msgid "Accounts"
+msgstr "Účty"
+
 #: src/launcher/ui/pages/global/AccountListPage.cpp:44
 msgctxt "AccountListPage|"
 msgid "Welcome!\n"
@@ -381,11 +386,6 @@ msgstr "Nepodarilo sa odstrániť aktuálny skin!"
 msgctxt "AccountListPage|"
 msgid "Please enter your skin site account email and password to add your account."
 msgstr ""
-
-#: src/launcher/ui/pages/global/AccountListPage.h:42
-msgctxt "AccountListPage|"
-msgid "Accounts"
-msgstr "Účty"
 
 #: src/launcher/minecraft/auth/AccountTask.cpp:41
 msgctxt "AccountTask|"
@@ -1764,6 +1764,11 @@ msgctxt "ImportPage|"
 msgid "Local file or link to a direct download:"
 msgstr "Lokálny súbor alebo linka priameho stiahnutia:"
 
+#: src/launcher/ui/pages/modplatform/ImportPage.h:40
+msgctxt "ImportPage|"
+msgid "Import from zip"
+msgstr "Importovať zo zipu"
+
 #: src/launcher/ui/pages/modplatform/ImportPage.cpp:107
 msgctxt "ImportPage|"
 msgid "Choose modpack"
@@ -1773,11 +1778,6 @@ msgstr "Zvoliť modpack"
 msgctxt "ImportPage|"
 msgid "Zip (*.zip *.mrpack)"
 msgstr ""
-
-#: src/launcher/ui/pages/modplatform/ImportPage.h:40
-msgctxt "ImportPage|"
-msgid "Import from zip"
-msgstr "Importovať zo zipu"
 
 #: src/launcher/meta/Index.cpp:77
 msgctxt "Index|"
@@ -2154,6 +2154,11 @@ msgctxt "InstanceSettingsPage|"
 msgid "Singleplayer world:"
 msgstr "Svet pre jedného hráča:"
 
+#: src/launcher/ui/pages/instance/InstanceSettingsPage.h:43
+msgctxt "InstanceSettingsPage|"
+msgid "Settings"
+msgstr "Nastavenia"
+
 #: src/launcher/ui/pages/instance/InstanceSettingsPage.cpp:349
 msgctxt "InstanceSettingsPage|"
 msgid "Select a Java version"
@@ -2163,11 +2168,6 @@ msgstr "Zvoľte Java verziu"
 msgctxt "InstanceSettingsPage|"
 msgid "Find Java executable"
 msgstr "Nájsť Java spúštač"
-
-#: src/launcher/ui/pages/instance/InstanceSettingsPage.h:43
-msgctxt "InstanceSettingsPage|"
-msgid "Settings"
-msgstr "Nastavenia"
 
 #: src/launcher/InstanceList.cpp:863
 msgctxt "InstanceStaging|"
@@ -4457,6 +4457,11 @@ msgctxt "ModFilterPage|"
 msgid "Remove selected mods"
 msgstr ""
 
+#: src/launcher/ui/pages/global/ModFilterPage.h:37
+msgctxt "ModFilterPage|"
+msgid "Mod Lists"
+msgstr ""
+
 #: src/launcher/ui/pages/global/ModFilterPage.cpp:155
 #: src/launcher/ui/pages/global/ModFilterPage.cpp:392
 msgctxt "ModFilterPage|"
@@ -4525,11 +4530,6 @@ msgstr ""
 msgctxt "ModFilterPage|"
 msgid "Drag and drop MOD files into the table to add them to %1.\n"
 "Select the items you want to remove, then click \"Remove Selected\"."
-msgstr ""
-
-#: src/launcher/ui/pages/global/ModFilterPage.h:37
-msgctxt "ModFilterPage|"
-msgid "Mod Lists"
 msgstr ""
 
 #: src/launcher/minecraft/mod/ModFolderModel.cpp:539
@@ -5007,6 +5007,11 @@ msgctxt "ModrinthPage|"
 msgid "Version selected:"
 msgstr "Zvolená verzia:"
 
+#: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.h:48
+msgctxt "ModrinthPage|"
+msgid "Modrinth"
+msgstr ""
+
 #: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp:39
 msgctxt "ModrinthPage|"
 msgid "Sort by relevance"
@@ -5041,11 +5046,6 @@ msgstr "Nepodarilo sa získať detaily o Modrinth modpacku..."
 msgctxt "ModrinthPage|"
 msgid "Loading..."
 msgstr "Načítava sa..."
-
-#: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.h:48
-msgctxt "ModrinthPage|"
-msgid "Modrinth"
-msgstr ""
 
 #: src/launcher/net/NetJob.cpp:148
 #, qt-format
@@ -5542,125 +5542,65 @@ msgctxt "ProxyPage|"
 msgid "Proxy"
 msgstr ""
 
-#: src/launcher/updater/v2/InstallController.cpp:50
+#: src/launcher/meta/BaseEntity.cpp:166
 #, qt-format
 msgctxt "QObject|"
-msgid "Couldn't make a folder for the backup of this update in:\n"
-"%1"
-msgstr ""
+msgid "Download of meta file %1"
+msgstr "Nahrávanie meta súboru %1"
 
-#: src/launcher/updater/v2/InstallController.cpp:85
+#: src/launcher/meta/JsonFormat.cpp:139 src/launcher/meta/JsonFormat.cpp:152
+#: src/launcher/meta/JsonFormat.cpp:165
+msgctxt "QObject|"
+msgid "Unknown format version!"
+msgstr "Neznámy formát verzie!"
+
+#: src/launcher/MMCTime.cpp:31
 #, qt-format
 msgctxt "QObject|"
-msgid "Couldn't update %1. Changes will be reverted.\n"
-"See the %2 log file for details."
+msgid "%1m %2s"
 msgstr ""
 
-#: src/launcher/updater/v2/InstallController.cpp:182
-msgctxt "QObject|"
-msgid "The new version didn't start or is too old and doesn't respond to startup checks."
-msgstr ""
-
-#: src/launcher/updater/v2/InstallController.cpp:206
-msgctxt "QObject|"
-msgid "Update failed!"
-msgstr "Vylepšenie zlyhalo!"
-
-#: src/launcher/updater/v2/InstallController.cpp:210
-msgctxt "QObject|"
-msgid "Roll back to previous version?"
-msgstr ""
-
-#: src/launcher/updater/v2/InstallController.cpp:226
+#: src/launcher/MMCTime.cpp:35
 #, qt-format
 msgctxt "QObject|"
-msgid "The rollback failed too.\n"
-"You will have to repair %1 manually.\n"
-"Please let us know why and how this happened."
-msgstr "Vrátenie verzie zlyhalo.\n"
-"Musíte opraviť %1 manuálne.\n"
-"Prosím dajte nám vedieť prečo a ako sa toto stalo."
+msgid "%1h %2m"
+msgstr ""
 
-#: src/launcher/updater/v2/InstallController.cpp:229
-msgctxt "QObject|"
-msgid "Rollback failed!"
-msgstr "Obnova neúspešná!"
-
-#: src/launcher/updater/v2/SystemRequirements.cpp:448
+#: src/launcher/MMCTime.cpp:37
 #, qt-format
 msgctxt "QObject|"
-msgid "The build's requirements are incomplete or not understood (%1)."
+msgid "%1d %2h %3m"
 msgstr ""
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:458
-#, qt-format
+#: src/launcher/tools/MCEditTool.cpp:31
 msgctxt "QObject|"
-msgid "The build is for %1, this computer runs %2."
-msgstr ""
+msgid "Path is empty"
+msgstr "Cesta je prázdna"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:469
-#, qt-format
+#: src/launcher/tools/MCEditTool.cpp:37 src/launcher/tools/JProfiler.cpp:105
 msgctxt "QObject|"
-msgid "The build needs a %1 processor, this computer has %2."
-msgstr ""
+msgid "Path does not exist"
+msgstr "Cesta neexistuje"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:469
+#: src/launcher/tools/MCEditTool.cpp:42
 msgctxt "QObject|"
-msgid "an unknown one"
-msgstr ""
+msgid "Path does not seem to be a MCEdit path"
+msgstr "Táto cesta nevyzerá ako cesta k MCEdit"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:485
-#, qt-format
+#: src/launcher/tools/JProfiler.cpp:99 src/launcher/tools/JVisualVM.cpp:92
 msgctxt "QObject|"
-msgid "The build needs %1 or newer, and the version on this computer could not be found out."
-msgstr ""
+msgid "Empty path"
+msgstr "Prázdna cesta"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:489
-#, qt-format
+#: src/launcher/tools/JProfiler.cpp:110
 msgctxt "QObject|"
-msgid "The build needs %1 or newer, this computer has %2."
-msgstr ""
+msgid "Invalid JProfiler install"
+msgstr "Chybná inštalácia JProfiler"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:519
-#, qt-format
+#: src/launcher/tools/JVisualVM.cpp:98
 msgctxt "QObject|"
-msgid "The build needs Qt %1 or a newer Qt %2, and the version on this computer could not be found out."
-msgstr ""
-
-#: src/launcher/updater/v2/SystemRequirements.cpp:523
-#, qt-format
-msgctxt "QObject|"
-msgid "The build needs Qt %1 or a newer Qt %2, this computer has Qt %3."
-msgstr ""
-
-#: src/launcher/updater/v2/Plan.cpp:141
-#, qt-format
-msgctxt "QObject|"
-msgid "Build %1 describes the version for this installation (%2) in a way this version can't read."
-msgstr ""
-
-#: src/launcher/updater/v2/Plan.cpp:145
-#, qt-format
-msgctxt "QObject|"
-msgid "Build %1 has no version for this installation (%2)."
-msgstr ""
-
-#: src/launcher/updater/v2/Checker.cpp:77
-msgctxt "QObject|"
-msgid "not found"
-msgstr ""
-
-#: src/launcher/updater/v2/Checker.cpp:81
-#, qt-format
-msgctxt "QObject|"
-msgid "HTTP status %1"
-msgstr ""
-
-#: src/launcher/updater/v2/Checker.cpp:83
-#, qt-format
-msgctxt "QObject|"
-msgid "network error %1"
-msgstr ""
+msgid "Invalid path to JVisualVM"
+msgstr "Chybná cesta k JVisualVM"
 
 #: src/launcher/JavaCommon.cpp:10
 msgctxt "QObject|"
@@ -5717,35 +5657,71 @@ msgctxt "QObject|"
 msgid "The specified java binary didn't work.<br />You should use the auto-detect feature, or set the path to the java executable.<br />"
 msgstr "Špecifikovaná java binárka nebude pracovať .<br />Použite auto-detectkciu alebo nastavte cestu k java spúšťaču.<br />"
 
-#: src/launcher/tools/JProfiler.cpp:99 src/launcher/tools/JVisualVM.cpp:92
+#: src/launcher/minecraft/auth/AccountData.cpp:440
+#, qt-format
 msgctxt "QObject|"
-msgid "Empty path"
-msgstr "Prázdna cesta"
+msgid "No profile (%1)"
+msgstr "Žiadny profil (%1)"
 
-#: src/launcher/tools/JProfiler.cpp:105 src/launcher/tools/MCEditTool.cpp:37
+#: src/launcher/minecraft/AssetsUtils.cpp:328
+#, qt-format
 msgctxt "QObject|"
-msgid "Path does not exist"
-msgstr "Cesta neexistuje"
+msgid "Assets for %1"
+msgstr "Herné súbory pre %1"
 
-#: src/launcher/tools/JProfiler.cpp:110
+#: src/launcher/minecraft/Component.cpp:250
 msgctxt "QObject|"
-msgid "Invalid JProfiler install"
-msgstr "Chybná inštalácia JProfiler"
+msgid "Patch is not loaded yet."
+msgstr "Záplata sa zatiaľ nenahrala."
 
-#: src/launcher/tools/JVisualVM.cpp:98
+#: src/launcher/minecraft/MojangVersionFormat.cpp:154
+#, qt-format
 msgctxt "QObject|"
-msgid "Invalid path to JVisualVM"
-msgstr "Chybná cesta k JVisualVM"
+msgid "processArguments is set to unknown value '%1'"
+msgstr "procesnýArgument je nastavený na neznámu hodnotu '%1'"
 
-#: src/launcher/tools/MCEditTool.cpp:31
+#: src/launcher/minecraft/MojangVersionFormat.cpp:179
+#, qt-format
 msgctxt "QObject|"
-msgid "Path is empty"
-msgstr "Cesta je prázdna"
+msgid "The 'minimumLauncherVersion' value of this version (%1) is higher than supported by %3 (%2). It might not work properly!"
+msgstr "Hodnota 'minimumLauncherVersion' tejto verzie (%1) je vyššia ako tá podporovaná %3 (%2). Nemusí fungovať správne!"
 
-#: src/launcher/tools/MCEditTool.cpp:42
+#: src/launcher/minecraft/MojangVersionFormat.cpp:299
+#, qt-format
 msgctxt "QObject|"
-msgid "Path does not seem to be a MCEdit path"
-msgstr "Táto cesta nevyzerá ako cesta k MCEdit"
+msgid "Library %1 name is broken and cannot be processed."
+msgstr "Názov knižnice %1 je nefunkčný a nemožno ho spracovať."
+
+#: src/launcher/minecraft/ProfileUtils.cpp:51
+#, qt-format
+msgctxt "QObject|"
+msgid "Invalid order file version, expected %1"
+msgstr "Chybné poradie súboru verzie, očakávané %1"
+
+#: src/launcher/minecraft/ProfileUtils.cpp:96
+#: src/launcher/minecraft/ProfileUtils.cpp:149
+#, qt-format
+msgctxt "QObject|"
+msgid "Unable to open the version file %1: %2."
+msgstr "Nie je možné otvoriť verziu súboru %1: %2."
+
+#: src/launcher/minecraft/ProfileUtils.cpp:117
+#, qt-format
+msgctxt "QObject|"
+msgid "Unable to process the version file %1: %2 at line %3 column %4."
+msgstr "Nepodarilo sa spracovať verziu súboru %1: %2 na riadku %3 v stĺpci %4."
+
+#: src/launcher/minecraft/ProfileUtils.cpp:157
+#, qt-format
+msgctxt "QObject|"
+msgid "Unable to process the version file %1."
+msgstr "Nepodarilo sa spracovať verziu súboru %1."
+
+#: src/launcher/minecraft/PackProfile.cpp:191
+#, qt-format
+msgctxt "QObject|"
+msgid "Invalid component file version, expected %1"
+msgstr "Nesprávna verzia súboru komponentu, očakávaná verzia %1"
 
 #: src/launcher/minecraft/OneSixVersionFormat.cpp:162
 msgctxt "QObject|"
@@ -5782,99 +5758,125 @@ msgctxt "QObject|"
 msgid "Version file contains unsupported element '+minecraftArguments'"
 msgstr "Súbor verzie  obsahuje nepodporovaný element '+minecraftArguments'"
 
-#: src/launcher/minecraft/Component.cpp:250
-msgctxt "QObject|"
-msgid "Patch is not loaded yet."
-msgstr "Záplata sa zatiaľ nenahrala."
-
-#: src/launcher/minecraft/PackProfile.cpp:191
+#: src/launcher/updater/v2/Plan.cpp:141
 #, qt-format
 msgctxt "QObject|"
-msgid "Invalid component file version, expected %1"
-msgstr "Nesprávna verzia súboru komponentu, očakávaná verzia %1"
+msgid "Build %1 describes the version for this installation (%2) in a way this version can't read."
+msgstr ""
 
-#: src/launcher/minecraft/MojangVersionFormat.cpp:154
+#: src/launcher/updater/v2/Plan.cpp:145
 #, qt-format
 msgctxt "QObject|"
-msgid "processArguments is set to unknown value '%1'"
-msgstr "procesnýArgument je nastavený na neznámu hodnotu '%1'"
+msgid "Build %1 has no version for this installation (%2)."
+msgstr ""
 
-#: src/launcher/minecraft/MojangVersionFormat.cpp:179
+#: src/launcher/updater/v2/Checker.cpp:77
+msgctxt "QObject|"
+msgid "not found"
+msgstr ""
+
+#: src/launcher/updater/v2/Checker.cpp:81
 #, qt-format
 msgctxt "QObject|"
-msgid "The 'minimumLauncherVersion' value of this version (%1) is higher than supported by %3 (%2). It might not work properly!"
-msgstr "Hodnota 'minimumLauncherVersion' tejto verzie (%1) je vyššia ako tá podporovaná %3 (%2). Nemusí fungovať správne!"
+msgid "HTTP status %1"
+msgstr ""
 
-#: src/launcher/minecraft/MojangVersionFormat.cpp:299
+#: src/launcher/updater/v2/Checker.cpp:83
 #, qt-format
 msgctxt "QObject|"
-msgid "Library %1 name is broken and cannot be processed."
-msgstr "Názov knižnice %1 je nefunkčný a nemožno ho spracovať."
+msgid "network error %1"
+msgstr ""
 
-#: src/launcher/minecraft/AssetsUtils.cpp:328
+#: src/launcher/updater/v2/SystemRequirements.cpp:448
 #, qt-format
 msgctxt "QObject|"
-msgid "Assets for %1"
-msgstr "Herné súbory pre %1"
+msgid "The build's requirements are incomplete or not understood (%1)."
+msgstr ""
 
-#: src/launcher/minecraft/auth/AccountData.cpp:440
+#: src/launcher/updater/v2/SystemRequirements.cpp:458
 #, qt-format
 msgctxt "QObject|"
-msgid "No profile (%1)"
-msgstr "Žiadny profil (%1)"
+msgid "The build is for %1, this computer runs %2."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:51
+#: src/launcher/updater/v2/SystemRequirements.cpp:469
 #, qt-format
 msgctxt "QObject|"
-msgid "Invalid order file version, expected %1"
-msgstr "Chybné poradie súboru verzie, očakávané %1"
+msgid "The build needs a %1 processor, this computer has %2."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:96
-#: src/launcher/minecraft/ProfileUtils.cpp:149
+#: src/launcher/updater/v2/SystemRequirements.cpp:469
+msgctxt "QObject|"
+msgid "an unknown one"
+msgstr ""
+
+#: src/launcher/updater/v2/SystemRequirements.cpp:485
 #, qt-format
 msgctxt "QObject|"
-msgid "Unable to open the version file %1: %2."
-msgstr "Nie je možné otvoriť verziu súboru %1: %2."
+msgid "The build needs %1 or newer, and the version on this computer could not be found out."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:117
+#: src/launcher/updater/v2/SystemRequirements.cpp:489
 #, qt-format
 msgctxt "QObject|"
-msgid "Unable to process the version file %1: %2 at line %3 column %4."
-msgstr "Nepodarilo sa spracovať verziu súboru %1: %2 na riadku %3 v stĺpci %4."
+msgid "The build needs %1 or newer, this computer has %2."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:157
+#: src/launcher/updater/v2/SystemRequirements.cpp:519
 #, qt-format
 msgctxt "QObject|"
-msgid "Unable to process the version file %1."
-msgstr "Nepodarilo sa spracovať verziu súboru %1."
+msgid "The build needs Qt %1 or a newer Qt %2, and the version on this computer could not be found out."
+msgstr ""
 
-#: src/launcher/meta/BaseEntity.cpp:166
+#: src/launcher/updater/v2/SystemRequirements.cpp:523
 #, qt-format
 msgctxt "QObject|"
-msgid "Download of meta file %1"
-msgstr "Nahrávanie meta súboru %1"
+msgid "The build needs Qt %1 or a newer Qt %2, this computer has Qt %3."
+msgstr ""
 
-#: src/launcher/meta/JsonFormat.cpp:139 src/launcher/meta/JsonFormat.cpp:152
-#: src/launcher/meta/JsonFormat.cpp:165
-msgctxt "QObject|"
-msgid "Unknown format version!"
-msgstr "Neznámy formát verzie!"
-
-#: src/launcher/ui/MainWindow.cpp:134
+#: src/launcher/updater/v2/InstallController.cpp:50
 #, qt-format
 msgctxt "QObject|"
-msgid "%1 (in use)"
-msgstr "%1 (používa sa)"
+msgid "Couldn't make a folder for the backup of this update in:\n"
+"%1"
+msgstr ""
 
-#: src/launcher/ui/pages/modplatform/import_ftb/Model.cpp:278
+#: src/launcher/updater/v2/InstallController.cpp:85
+#, qt-format
 msgctxt "QObject|"
-msgid "Description is missing in the FTB App instance."
-msgstr "V inštancii aplikácie FTB chýba popis."
+msgid "Couldn't update %1. Changes will be reverted.\n"
+"See the %2 log file for details."
+msgstr ""
 
-#: src/launcher/ui/pages/instance/ServersPage.cpp:32
+#: src/launcher/updater/v2/InstallController.cpp:182
 msgctxt "QObject|"
-msgid "Minecraft Server"
-msgstr "Server Minecraft"
+msgid "The new version didn't start or is too old and doesn't respond to startup checks."
+msgstr ""
+
+#: src/launcher/updater/v2/InstallController.cpp:206
+msgctxt "QObject|"
+msgid "Update failed!"
+msgstr "Vylepšenie zlyhalo!"
+
+#: src/launcher/updater/v2/InstallController.cpp:210
+msgctxt "QObject|"
+msgid "Roll back to previous version?"
+msgstr ""
+
+#: src/launcher/updater/v2/InstallController.cpp:226
+#, qt-format
+msgctxt "QObject|"
+msgid "The rollback failed too.\n"
+"You will have to repair %1 manually.\n"
+"Please let us know why and how this happened."
+msgstr "Vrátenie verzie zlyhalo.\n"
+"Musíte opraviť %1 manuálne.\n"
+"Prosím dajte nám vedieť prečo a ako sa toto stalo."
+
+#: src/launcher/updater/v2/InstallController.cpp:229
+msgctxt "QObject|"
+msgid "Rollback failed!"
+msgstr "Obnova neúspešná!"
 
 #: src/launcher/ui/GuiUtil.cpp:42 src/launcher/ui/GuiUtil.cpp:53
 msgctxt "QObject|"
@@ -5897,6 +5899,43 @@ msgctxt "QObject|"
 msgid "The <a href=\"%1\">link to the uploaded log</a> has been placed in your clipboard."
 msgstr "<a href=\"%1\">Linka k odoslanému logu</a> bola uložená do clipboardu."
 
+#: src/launcher/ui/themes/SystemTheme.cpp:17
+msgctxt "QObject|"
+msgid "System"
+msgstr "Systém"
+
+#: src/launcher/ui/themes/BrightTheme.cpp:10
+msgctxt "QObject|"
+msgid "Bright"
+msgstr "Svetlý"
+
+#: src/launcher/ui/themes/CustomTheme.cpp:142
+#, qt-format
+msgctxt "QObject|"
+msgid "Its stylesheet (%1) is outside of its folder."
+msgstr ""
+
+#: src/launcher/ui/themes/DarkTheme.cpp:10
+msgctxt "QObject|"
+msgid "Dark"
+msgstr "Tmavý"
+
+#: src/launcher/ui/MainWindow.cpp:134
+#, qt-format
+msgctxt "QObject|"
+msgid "%1 (in use)"
+msgstr "%1 (používa sa)"
+
+#: src/launcher/ui/pages/instance/ServersPage.cpp:32
+msgctxt "QObject|"
+msgid "Minecraft Server"
+msgstr "Server Minecraft"
+
+#: src/launcher/ui/pages/modplatform/import_ftb/Model.cpp:278
+msgctxt "QObject|"
+msgid "Description is missing in the FTB App instance."
+msgstr "V inštancii aplikácie FTB chýba popis."
+
 #: src/launcher/ui/widgets/JavaSettingsWidget.cpp:290
 msgctxt "QObject|"
 msgid "The specified file either doesn't exist or is not a proper executable."
@@ -5918,6 +5957,28 @@ msgctxt "QObject|"
 msgid "Java test succeeded!<br />Platform reported: %1<br />Java version reported: %2<br />"
 msgstr "Java test úspešný!<br />Nahlásená platforma: %1<br />Nahlásená verzia Javy: %2<br />"
 
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:114
+msgctxt "QObject|"
+msgid "<p>Your version already contains every commit in this changelog.</p>"
+msgstr ""
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:118
+msgctxt "QObject|"
+msgid "<p>Following commits were added since last update:</p>"
+msgstr "<p>Od poslednej aktualizácie boli pridané nasledujúce potvrdenia:</p>"
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:123
+#, qt-format
+msgctxt "QObject|"
+msgid "<p>Your version is too old, the changelog may be incomplete. Showing the latest %1 commits:</p>"
+msgstr ""
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:129
+#, qt-format
+msgctxt "QObject|"
+msgid "<p>You can <a href=\"%1\">look at the changes on github</a>.</p>"
+msgstr "<p>Tu môžete <a href=\"%1\">vidieť zmeny na githube</a>.</p>"
+
 #: src/launcher/ui/dialogs/AboutDialog.cpp:37
 msgctxt "QObject|About Credits"
 msgid "Original Author"
@@ -5933,44 +5994,6 @@ msgctxt "QObject|About Credits"
 msgid "Patrons"
 msgstr "Patróni"
 
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:102
-msgctxt "QObject|"
-msgid "<p>Following commits were added since last update:</p>"
-msgstr "<p>Od poslednej aktualizácie boli pridané nasledujúce potvrdenia:</p>"
-
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:106
-#, qt-format
-msgctxt "QObject|"
-msgid "<p>Your version is too old, the changelog may be incomplete. Showing the latest %1 commits:</p>"
-msgstr ""
-
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:112
-#, qt-format
-msgctxt "QObject|"
-msgid "<p>You can <a href=\"%1\">look at the changes on github</a>.</p>"
-msgstr "<p>Tu môžete <a href=\"%1\">vidieť zmeny na githube</a>.</p>"
-
-#: src/launcher/ui/themes/SystemTheme.cpp:17
-msgctxt "QObject|"
-msgid "System"
-msgstr "Systém"
-
-#: src/launcher/ui/themes/CustomTheme.cpp:142
-#, qt-format
-msgctxt "QObject|"
-msgid "Its stylesheet (%1) is outside of its folder."
-msgstr ""
-
-#: src/launcher/ui/themes/BrightTheme.cpp:10
-msgctxt "QObject|"
-msgid "Bright"
-msgstr "Svetlý"
-
-#: src/launcher/ui/themes/DarkTheme.cpp:10
-msgctxt "QObject|"
-msgid "Dark"
-msgstr "Tmavý"
-
 #: src/launcher/DesktopIntegration_linux.cpp:60
 msgctxt "QObject|"
 msgid "This copy of MiniSkins is in a temporary folder."
@@ -5980,24 +6003,6 @@ msgstr ""
 #, qt-format
 msgctxt "QObject|"
 msgid "This copy of MiniSkins has no start script (%1)."
-msgstr ""
-
-#: src/launcher/MMCTime.cpp:31
-#, qt-format
-msgctxt "QObject|"
-msgid "%1m %2s"
-msgstr ""
-
-#: src/launcher/MMCTime.cpp:35
-#, qt-format
-msgctxt "QObject|"
-msgid "%1h %2m"
-msgstr ""
-
-#: src/launcher/MMCTime.cpp:37
-#, qt-format
-msgctxt "QObject|"
-msgid "%1d %2h %3m"
 msgstr ""
 
 #: src/launcher/minecraft/mod/ResourcePackFolderModel.cpp:10
@@ -6203,15 +6208,15 @@ msgctxt "ServersPage|"
 msgid "Join"
 msgstr "Pripojiť"
 
-#: src/launcher/ui/pages/instance/ServersPage.cpp:606
-msgctxt "ServersPage|"
-msgid "Context menu"
-msgstr "Kontextové menu"
-
 #: src/launcher/ui/pages/instance/ServersPage.h:46
 msgctxt "ServersPage|"
 msgid "Servers"
 msgstr "Servery"
+
+#: src/launcher/ui/pages/instance/ServersPage.cpp:606
+msgctxt "ServersPage|"
+msgid "Context menu"
+msgstr "Kontextové menu"
 
 #: src/launcher/ui/setupwizard/SetupWizard.cpp:28
 msgctxt "SetupWizard|"
@@ -6464,15 +6469,15 @@ msgctxt "TechnicPage|"
 msgid "Search"
 msgstr "Hľadať"
 
-#: src/launcher/ui/pages/modplatform/technic/TechnicPage.cpp:199
-msgctxt "TechnicPage|"
-msgid " by "
-msgstr " od "
-
 #: src/launcher/ui/pages/modplatform/technic/TechnicPage.h:48
 msgctxt "TechnicPage|"
 msgid "Technic"
 msgstr ""
+
+#: src/launcher/ui/pages/modplatform/technic/TechnicPage.cpp:199
+msgctxt "TechnicPage|"
+msgid " by "
+msgstr " od "
 
 #: src/launcher/minecraft/mod/TexturePackFolderModel.cpp:10
 msgctxt "TexturePackFolderModel|"
@@ -7049,11 +7054,16 @@ msgctxt "UpdateDialog|"
 msgid "<center><h1>Loading changelog...</h1></center>"
 msgstr "<center><h1>Načítavanie zoznamu zmien...</h1></center>"
 
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:134
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:149
+msgctxt "UpdateDialog|"
+msgid "<p align=\"center\"><span style=\"font-size:22pt;\">Failed to parse changelog...</span></p>"
+msgstr ""
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:157
 #, qt-format
 msgctxt "UpdateDialog|"
-msgid "<p align=\"center\" <span style=\"font-size:22pt;\">Failed to fetch changelog... Error: %1</span></p>"
-msgstr "<p align=\"center\" <span style=\"font-size:22pt;\">Nepodarilo sa nahrať zmenový súbor... Chyba: %1</span></p>"
+msgid "<p align=\"center\"><span style=\"font-size:22pt;\">Failed to fetch changelog... Error: %1</span></p>"
+msgstr ""
 
 #: src/launcher/updater/v2/Checker.cpp:262
 #, qt-format
@@ -7781,11 +7791,6 @@ msgctxt "WorldListPage|"
 msgid "Manage datapacks inside the world."
 msgstr "Spravovať dátové balíčky sveta."
 
-#: src/launcher/ui/pages/instance/WorldListPage.h:44
-msgctxt "WorldListPage|"
-msgid "Worlds"
-msgstr "Svety"
-
 #: src/launcher/ui/pages/instance/WorldListPage.cpp:109
 msgctxt "WorldListPage|"
 msgid "Context menu"
@@ -7866,6 +7871,11 @@ msgstr "Zadajte nový názov pre kópiu."
 msgctxt "WorldListPage|"
 msgid "Enter a new world name."
 msgstr "Zadajte nový názov sveta."
+
+#: src/launcher/ui/pages/instance/WorldListPage.h:44
+msgctxt "WorldListPage|"
+msgid "Worlds"
+msgstr "Svety"
 
 #: src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp:20
 #, qt-format
