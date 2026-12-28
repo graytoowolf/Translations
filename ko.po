@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: miniskins\n"
 "Language-Team: Korean\n"
 "Language: ko_KR\n"
-"PO-Revision-Date: 2026-11-27 12:36\n"
+"PO-Revision-Date: 2026-12-11 14:16\n"
 
 #: src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp:95
 msgctxt "ATLauncher::PackInstallTask|"
@@ -356,6 +356,11 @@ msgctxt "AccountListPage|"
 msgid "Add skin site account"
 msgstr ""
 
+#: src/launcher/ui/pages/global/AccountListPage.h:42
+msgctxt "AccountListPage|"
+msgid "Accounts"
+msgstr "계정"
+
 #: src/launcher/ui/pages/global/AccountListPage.cpp:44
 msgctxt "AccountListPage|"
 msgid "Welcome!\n"
@@ -381,11 +386,6 @@ msgstr "현재 스킨 삭제에 실패했습니다!"
 msgctxt "AccountListPage|"
 msgid "Please enter your skin site account email and password to add your account."
 msgstr ""
-
-#: src/launcher/ui/pages/global/AccountListPage.h:42
-msgctxt "AccountListPage|"
-msgid "Accounts"
-msgstr "계정"
 
 #: src/launcher/minecraft/auth/AccountTask.cpp:41
 msgctxt "AccountTask|"
@@ -1764,6 +1764,11 @@ msgctxt "ImportPage|"
 msgid "Local file or link to a direct download:"
 msgstr "로컬 파일 또는 다운로드 링크:"
 
+#: src/launcher/ui/pages/modplatform/ImportPage.h:40
+msgctxt "ImportPage|"
+msgid "Import from zip"
+msgstr "Zip으로부터 읽어들이기"
+
 #: src/launcher/ui/pages/modplatform/ImportPage.cpp:107
 msgctxt "ImportPage|"
 msgid "Choose modpack"
@@ -1773,11 +1778,6 @@ msgstr "모드팩 선택"
 msgctxt "ImportPage|"
 msgid "Zip (*.zip *.mrpack)"
 msgstr "압축파일 (*.zip *.mrpack)"
-
-#: src/launcher/ui/pages/modplatform/ImportPage.h:40
-msgctxt "ImportPage|"
-msgid "Import from zip"
-msgstr "Zip으로부터 읽어들이기"
 
 #: src/launcher/meta/Index.cpp:77
 msgctxt "Index|"
@@ -2154,6 +2154,11 @@ msgctxt "InstanceSettingsPage|"
 msgid "Singleplayer world:"
 msgstr "싱글플레이 월드:"
 
+#: src/launcher/ui/pages/instance/InstanceSettingsPage.h:43
+msgctxt "InstanceSettingsPage|"
+msgid "Settings"
+msgstr "설정"
+
 #: src/launcher/ui/pages/instance/InstanceSettingsPage.cpp:349
 msgctxt "InstanceSettingsPage|"
 msgid "Select a Java version"
@@ -2163,11 +2168,6 @@ msgstr "자바 버전을 선택하세요"
 msgctxt "InstanceSettingsPage|"
 msgid "Find Java executable"
 msgstr "자바 실행 파일 찾기"
-
-#: src/launcher/ui/pages/instance/InstanceSettingsPage.h:43
-msgctxt "InstanceSettingsPage|"
-msgid "Settings"
-msgstr "설정"
 
 #: src/launcher/InstanceList.cpp:863
 msgctxt "InstanceStaging|"
@@ -4457,6 +4457,11 @@ msgctxt "ModFilterPage|"
 msgid "Remove selected mods"
 msgstr ""
 
+#: src/launcher/ui/pages/global/ModFilterPage.h:37
+msgctxt "ModFilterPage|"
+msgid "Mod Lists"
+msgstr ""
+
 #: src/launcher/ui/pages/global/ModFilterPage.cpp:155
 #: src/launcher/ui/pages/global/ModFilterPage.cpp:392
 msgctxt "ModFilterPage|"
@@ -4525,11 +4530,6 @@ msgstr ""
 msgctxt "ModFilterPage|"
 msgid "Drag and drop MOD files into the table to add them to %1.\n"
 "Select the items you want to remove, then click \"Remove Selected\"."
-msgstr ""
-
-#: src/launcher/ui/pages/global/ModFilterPage.h:37
-msgctxt "ModFilterPage|"
-msgid "Mod Lists"
 msgstr ""
 
 #: src/launcher/minecraft/mod/ModFolderModel.cpp:539
@@ -5007,6 +5007,11 @@ msgctxt "ModrinthPage|"
 msgid "Version selected:"
 msgstr "선택된 버전:"
 
+#: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.h:48
+msgctxt "ModrinthPage|"
+msgid "Modrinth"
+msgstr ""
+
 #: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp:39
 msgctxt "ModrinthPage|"
 msgid "Sort by relevance"
@@ -5041,11 +5046,6 @@ msgstr "Modrinth 모드팩 세부 정보를 가져오지 못했습니다..."
 msgctxt "ModrinthPage|"
 msgid "Loading..."
 msgstr "불러오는 중…"
-
-#: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.h:48
-msgctxt "ModrinthPage|"
-msgid "Modrinth"
-msgstr ""
 
 #: src/launcher/net/NetJob.cpp:148
 #, qt-format
@@ -5542,125 +5542,65 @@ msgctxt "ProxyPage|"
 msgid "Proxy"
 msgstr "프록시"
 
-#: src/launcher/updater/v2/InstallController.cpp:50
+#: src/launcher/meta/BaseEntity.cpp:166
 #, qt-format
 msgctxt "QObject|"
-msgid "Couldn't make a folder for the backup of this update in:\n"
-"%1"
-msgstr ""
+msgid "Download of meta file %1"
+msgstr "%1 메타 파일들을 다운로드 하는 중"
 
-#: src/launcher/updater/v2/InstallController.cpp:85
+#: src/launcher/meta/JsonFormat.cpp:139 src/launcher/meta/JsonFormat.cpp:152
+#: src/launcher/meta/JsonFormat.cpp:165
+msgctxt "QObject|"
+msgid "Unknown format version!"
+msgstr "알 수 없는 포맷 버전!"
+
+#: src/launcher/MMCTime.cpp:31
 #, qt-format
 msgctxt "QObject|"
-msgid "Couldn't update %1. Changes will be reverted.\n"
-"See the %2 log file for details."
-msgstr ""
+msgid "%1m %2s"
+msgstr "%1분 %2초"
 
-#: src/launcher/updater/v2/InstallController.cpp:182
-msgctxt "QObject|"
-msgid "The new version didn't start or is too old and doesn't respond to startup checks."
-msgstr ""
-
-#: src/launcher/updater/v2/InstallController.cpp:206
-msgctxt "QObject|"
-msgid "Update failed!"
-msgstr "업로드 실패!"
-
-#: src/launcher/updater/v2/InstallController.cpp:210
-msgctxt "QObject|"
-msgid "Roll back to previous version?"
-msgstr ""
-
-#: src/launcher/updater/v2/InstallController.cpp:226
+#: src/launcher/MMCTime.cpp:35
 #, qt-format
 msgctxt "QObject|"
-msgid "The rollback failed too.\n"
-"You will have to repair %1 manually.\n"
-"Please let us know why and how this happened."
-msgstr "롤백조차 실패하였습니다.\n"
-"%1를 직접 고치셔야 할 것 같습니다.\n"
-"우리들에게 어떻게 일어난 일이고, 왜 일어났는지 보고해주시기 바랍니다."
+msgid "%1h %2m"
+msgstr "%1시 %2분"
 
-#: src/launcher/updater/v2/InstallController.cpp:229
-msgctxt "QObject|"
-msgid "Rollback failed!"
-msgstr "롤백 실패!"
-
-#: src/launcher/updater/v2/SystemRequirements.cpp:448
+#: src/launcher/MMCTime.cpp:37
 #, qt-format
 msgctxt "QObject|"
-msgid "The build's requirements are incomplete or not understood (%1)."
-msgstr ""
+msgid "%1d %2h %3m"
+msgstr "%1일 %2시 %3분"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:458
-#, qt-format
+#: src/launcher/tools/MCEditTool.cpp:31
 msgctxt "QObject|"
-msgid "The build is for %1, this computer runs %2."
-msgstr ""
+msgid "Path is empty"
+msgstr "경로가 비어있습니다"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:469
-#, qt-format
+#: src/launcher/tools/MCEditTool.cpp:37 src/launcher/tools/JProfiler.cpp:105
 msgctxt "QObject|"
-msgid "The build needs a %1 processor, this computer has %2."
-msgstr ""
+msgid "Path does not exist"
+msgstr "존재하지 않는 경로"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:469
+#: src/launcher/tools/MCEditTool.cpp:42
 msgctxt "QObject|"
-msgid "an unknown one"
-msgstr ""
+msgid "Path does not seem to be a MCEdit path"
+msgstr "경로가 MCEdit 경로인 것 같지 않습니다"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:485
-#, qt-format
+#: src/launcher/tools/JProfiler.cpp:99 src/launcher/tools/JVisualVM.cpp:92
 msgctxt "QObject|"
-msgid "The build needs %1 or newer, and the version on this computer could not be found out."
-msgstr ""
+msgid "Empty path"
+msgstr "빈 경로"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:489
-#, qt-format
+#: src/launcher/tools/JProfiler.cpp:110
 msgctxt "QObject|"
-msgid "The build needs %1 or newer, this computer has %2."
-msgstr ""
+msgid "Invalid JProfiler install"
+msgstr "유효하지 않은 JProfiler 설치"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:519
-#, qt-format
+#: src/launcher/tools/JVisualVM.cpp:98
 msgctxt "QObject|"
-msgid "The build needs Qt %1 or a newer Qt %2, and the version on this computer could not be found out."
-msgstr ""
-
-#: src/launcher/updater/v2/SystemRequirements.cpp:523
-#, qt-format
-msgctxt "QObject|"
-msgid "The build needs Qt %1 or a newer Qt %2, this computer has Qt %3."
-msgstr ""
-
-#: src/launcher/updater/v2/Plan.cpp:141
-#, qt-format
-msgctxt "QObject|"
-msgid "Build %1 describes the version for this installation (%2) in a way this version can't read."
-msgstr ""
-
-#: src/launcher/updater/v2/Plan.cpp:145
-#, qt-format
-msgctxt "QObject|"
-msgid "Build %1 has no version for this installation (%2)."
-msgstr ""
-
-#: src/launcher/updater/v2/Checker.cpp:77
-msgctxt "QObject|"
-msgid "not found"
-msgstr ""
-
-#: src/launcher/updater/v2/Checker.cpp:81
-#, qt-format
-msgctxt "QObject|"
-msgid "HTTP status %1"
-msgstr ""
-
-#: src/launcher/updater/v2/Checker.cpp:83
-#, qt-format
-msgctxt "QObject|"
-msgid "network error %1"
-msgstr ""
+msgid "Invalid path to JVisualVM"
+msgstr "유효하지 않은 JVisualVM 경로"
 
 #: src/launcher/JavaCommon.cpp:10
 msgctxt "QObject|"
@@ -5718,35 +5658,71 @@ msgctxt "QObject|"
 msgid "The specified java binary didn't work.<br />You should use the auto-detect feature, or set the path to the java executable.<br />"
 msgstr "지정된 자바 바이너리는 동작하지 않습니다.<br />자동감지 기능을 사용하거나, path 환경 변수에 자바 실행파일 경로를 추가하세요.<br />"
 
-#: src/launcher/tools/JProfiler.cpp:99 src/launcher/tools/JVisualVM.cpp:92
+#: src/launcher/minecraft/auth/AccountData.cpp:440
+#, qt-format
 msgctxt "QObject|"
-msgid "Empty path"
-msgstr "빈 경로"
+msgid "No profile (%1)"
+msgstr "프로필 없음(%1)"
 
-#: src/launcher/tools/JProfiler.cpp:105 src/launcher/tools/MCEditTool.cpp:37
+#: src/launcher/minecraft/AssetsUtils.cpp:328
+#, qt-format
 msgctxt "QObject|"
-msgid "Path does not exist"
-msgstr "존재하지 않는 경로"
+msgid "Assets for %1"
+msgstr "%1의 에셋"
 
-#: src/launcher/tools/JProfiler.cpp:110
+#: src/launcher/minecraft/Component.cpp:250
 msgctxt "QObject|"
-msgid "Invalid JProfiler install"
-msgstr "유효하지 않은 JProfiler 설치"
+msgid "Patch is not loaded yet."
+msgstr "패치가 아직 로드되지 않았습니다."
 
-#: src/launcher/tools/JVisualVM.cpp:98
+#: src/launcher/minecraft/MojangVersionFormat.cpp:154
+#, qt-format
 msgctxt "QObject|"
-msgid "Invalid path to JVisualVM"
-msgstr "유효하지 않은 JVisualVM 경로"
+msgid "processArguments is set to unknown value '%1'"
+msgstr "processArguments이 알 수 없는 값 '%1'으로 설정되었습니다"
 
-#: src/launcher/tools/MCEditTool.cpp:31
+#: src/launcher/minecraft/MojangVersionFormat.cpp:179
+#, qt-format
 msgctxt "QObject|"
-msgid "Path is empty"
-msgstr "경로가 비어있습니다"
+msgid "The 'minimumLauncherVersion' value of this version (%1) is higher than supported by %3 (%2). It might not work properly!"
+msgstr "이 버전의 'minimumLauncherVersion' 값(%1) 이 %3가 지원하는 (%2) 보다 높습니다. 올바로 작동하지 않을 수 있습니다!"
 
-#: src/launcher/tools/MCEditTool.cpp:42
+#: src/launcher/minecraft/MojangVersionFormat.cpp:299
+#, qt-format
 msgctxt "QObject|"
-msgid "Path does not seem to be a MCEdit path"
-msgstr "경로가 MCEdit 경로인 것 같지 않습니다"
+msgid "Library %1 name is broken and cannot be processed."
+msgstr "라이브러리 %1 이름이 손상되어 처리할 수 없습니다."
+
+#: src/launcher/minecraft/ProfileUtils.cpp:51
+#, qt-format
+msgctxt "QObject|"
+msgid "Invalid order file version, expected %1"
+msgstr "유효하지 않은 순서의 파일 버전, %1을 예상하였음"
+
+#: src/launcher/minecraft/ProfileUtils.cpp:96
+#: src/launcher/minecraft/ProfileUtils.cpp:149
+#, qt-format
+msgctxt "QObject|"
+msgid "Unable to open the version file %1: %2."
+msgstr "버전 파일 %1을 열 수 없습니다: %2."
+
+#: src/launcher/minecraft/ProfileUtils.cpp:117
+#, qt-format
+msgctxt "QObject|"
+msgid "Unable to process the version file %1: %2 at line %3 column %4."
+msgstr "버전 파일 %1을 처리할 수 없습니다: %3번째 줄의 %4열, %2."
+
+#: src/launcher/minecraft/ProfileUtils.cpp:157
+#, qt-format
+msgctxt "QObject|"
+msgid "Unable to process the version file %1."
+msgstr "버전 파일 %1을 처리 할 수 없습니다."
+
+#: src/launcher/minecraft/PackProfile.cpp:191
+#, qt-format
+msgctxt "QObject|"
+msgid "Invalid component file version, expected %1"
+msgstr "유효하지 않은 컴포넌트 파일 버전, %1을 예상하였음"
 
 #: src/launcher/minecraft/OneSixVersionFormat.cpp:162
 msgctxt "QObject|"
@@ -5783,99 +5759,125 @@ msgctxt "QObject|"
 msgid "Version file contains unsupported element '+minecraftArguments'"
 msgstr "버전 파일이 지원되지 않는 요소 '+minecraftArguments'를 지니고 있음"
 
-#: src/launcher/minecraft/Component.cpp:250
-msgctxt "QObject|"
-msgid "Patch is not loaded yet."
-msgstr "패치가 아직 로드되지 않았습니다."
-
-#: src/launcher/minecraft/PackProfile.cpp:191
+#: src/launcher/updater/v2/Plan.cpp:141
 #, qt-format
 msgctxt "QObject|"
-msgid "Invalid component file version, expected %1"
-msgstr "유효하지 않은 컴포넌트 파일 버전, %1을 예상하였음"
+msgid "Build %1 describes the version for this installation (%2) in a way this version can't read."
+msgstr ""
 
-#: src/launcher/minecraft/MojangVersionFormat.cpp:154
+#: src/launcher/updater/v2/Plan.cpp:145
 #, qt-format
 msgctxt "QObject|"
-msgid "processArguments is set to unknown value '%1'"
-msgstr "processArguments이 알 수 없는 값 '%1'으로 설정되었습니다"
+msgid "Build %1 has no version for this installation (%2)."
+msgstr ""
 
-#: src/launcher/minecraft/MojangVersionFormat.cpp:179
+#: src/launcher/updater/v2/Checker.cpp:77
+msgctxt "QObject|"
+msgid "not found"
+msgstr ""
+
+#: src/launcher/updater/v2/Checker.cpp:81
 #, qt-format
 msgctxt "QObject|"
-msgid "The 'minimumLauncherVersion' value of this version (%1) is higher than supported by %3 (%2). It might not work properly!"
-msgstr "이 버전의 'minimumLauncherVersion' 값(%1) 이 %3가 지원하는 (%2) 보다 높습니다. 올바로 작동하지 않을 수 있습니다!"
+msgid "HTTP status %1"
+msgstr ""
 
-#: src/launcher/minecraft/MojangVersionFormat.cpp:299
+#: src/launcher/updater/v2/Checker.cpp:83
 #, qt-format
 msgctxt "QObject|"
-msgid "Library %1 name is broken and cannot be processed."
-msgstr "라이브러리 %1 이름이 손상되어 처리할 수 없습니다."
+msgid "network error %1"
+msgstr ""
 
-#: src/launcher/minecraft/AssetsUtils.cpp:328
+#: src/launcher/updater/v2/SystemRequirements.cpp:448
 #, qt-format
 msgctxt "QObject|"
-msgid "Assets for %1"
-msgstr "%1의 에셋"
+msgid "The build's requirements are incomplete or not understood (%1)."
+msgstr ""
 
-#: src/launcher/minecraft/auth/AccountData.cpp:440
+#: src/launcher/updater/v2/SystemRequirements.cpp:458
 #, qt-format
 msgctxt "QObject|"
-msgid "No profile (%1)"
-msgstr "프로필 없음(%1)"
+msgid "The build is for %1, this computer runs %2."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:51
+#: src/launcher/updater/v2/SystemRequirements.cpp:469
 #, qt-format
 msgctxt "QObject|"
-msgid "Invalid order file version, expected %1"
-msgstr "유효하지 않은 순서의 파일 버전, %1을 예상하였음"
+msgid "The build needs a %1 processor, this computer has %2."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:96
-#: src/launcher/minecraft/ProfileUtils.cpp:149
+#: src/launcher/updater/v2/SystemRequirements.cpp:469
+msgctxt "QObject|"
+msgid "an unknown one"
+msgstr ""
+
+#: src/launcher/updater/v2/SystemRequirements.cpp:485
 #, qt-format
 msgctxt "QObject|"
-msgid "Unable to open the version file %1: %2."
-msgstr "버전 파일 %1을 열 수 없습니다: %2."
+msgid "The build needs %1 or newer, and the version on this computer could not be found out."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:117
+#: src/launcher/updater/v2/SystemRequirements.cpp:489
 #, qt-format
 msgctxt "QObject|"
-msgid "Unable to process the version file %1: %2 at line %3 column %4."
-msgstr "버전 파일 %1을 처리할 수 없습니다: %3번째 줄의 %4열, %2."
+msgid "The build needs %1 or newer, this computer has %2."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:157
+#: src/launcher/updater/v2/SystemRequirements.cpp:519
 #, qt-format
 msgctxt "QObject|"
-msgid "Unable to process the version file %1."
-msgstr "버전 파일 %1을 처리 할 수 없습니다."
+msgid "The build needs Qt %1 or a newer Qt %2, and the version on this computer could not be found out."
+msgstr ""
 
-#: src/launcher/meta/BaseEntity.cpp:166
+#: src/launcher/updater/v2/SystemRequirements.cpp:523
 #, qt-format
 msgctxt "QObject|"
-msgid "Download of meta file %1"
-msgstr "%1 메타 파일들을 다운로드 하는 중"
+msgid "The build needs Qt %1 or a newer Qt %2, this computer has Qt %3."
+msgstr ""
 
-#: src/launcher/meta/JsonFormat.cpp:139 src/launcher/meta/JsonFormat.cpp:152
-#: src/launcher/meta/JsonFormat.cpp:165
-msgctxt "QObject|"
-msgid "Unknown format version!"
-msgstr "알 수 없는 포맷 버전!"
-
-#: src/launcher/ui/MainWindow.cpp:134
+#: src/launcher/updater/v2/InstallController.cpp:50
 #, qt-format
 msgctxt "QObject|"
-msgid "%1 (in use)"
-msgstr "%1 (이미 사용중)"
+msgid "Couldn't make a folder for the backup of this update in:\n"
+"%1"
+msgstr ""
 
-#: src/launcher/ui/pages/modplatform/import_ftb/Model.cpp:278
+#: src/launcher/updater/v2/InstallController.cpp:85
+#, qt-format
 msgctxt "QObject|"
-msgid "Description is missing in the FTB App instance."
-msgstr "FTB App 인스턴스에 설명이 없습니다."
+msgid "Couldn't update %1. Changes will be reverted.\n"
+"See the %2 log file for details."
+msgstr ""
 
-#: src/launcher/ui/pages/instance/ServersPage.cpp:32
+#: src/launcher/updater/v2/InstallController.cpp:182
 msgctxt "QObject|"
-msgid "Minecraft Server"
-msgstr "마인크래프트 서버"
+msgid "The new version didn't start or is too old and doesn't respond to startup checks."
+msgstr ""
+
+#: src/launcher/updater/v2/InstallController.cpp:206
+msgctxt "QObject|"
+msgid "Update failed!"
+msgstr "업로드 실패!"
+
+#: src/launcher/updater/v2/InstallController.cpp:210
+msgctxt "QObject|"
+msgid "Roll back to previous version?"
+msgstr ""
+
+#: src/launcher/updater/v2/InstallController.cpp:226
+#, qt-format
+msgctxt "QObject|"
+msgid "The rollback failed too.\n"
+"You will have to repair %1 manually.\n"
+"Please let us know why and how this happened."
+msgstr "롤백조차 실패하였습니다.\n"
+"%1를 직접 고치셔야 할 것 같습니다.\n"
+"우리들에게 어떻게 일어난 일이고, 왜 일어났는지 보고해주시기 바랍니다."
+
+#: src/launcher/updater/v2/InstallController.cpp:229
+msgctxt "QObject|"
+msgid "Rollback failed!"
+msgstr "롤백 실패!"
 
 #: src/launcher/ui/GuiUtil.cpp:42 src/launcher/ui/GuiUtil.cpp:53
 msgctxt "QObject|"
@@ -5898,6 +5900,43 @@ msgctxt "QObject|"
 msgid "The <a href=\"%1\">link to the uploaded log</a> has been placed in your clipboard."
 msgstr "<a href=\"%1\">업로드된 로그 링크</a>는 클립보드에 복사되었습니다."
 
+#: src/launcher/ui/themes/SystemTheme.cpp:17
+msgctxt "QObject|"
+msgid "System"
+msgstr "시스템"
+
+#: src/launcher/ui/themes/BrightTheme.cpp:10
+msgctxt "QObject|"
+msgid "Bright"
+msgstr "밝음"
+
+#: src/launcher/ui/themes/CustomTheme.cpp:142
+#, qt-format
+msgctxt "QObject|"
+msgid "Its stylesheet (%1) is outside of its folder."
+msgstr ""
+
+#: src/launcher/ui/themes/DarkTheme.cpp:10
+msgctxt "QObject|"
+msgid "Dark"
+msgstr "어두움"
+
+#: src/launcher/ui/MainWindow.cpp:134
+#, qt-format
+msgctxt "QObject|"
+msgid "%1 (in use)"
+msgstr "%1 (이미 사용중)"
+
+#: src/launcher/ui/pages/instance/ServersPage.cpp:32
+msgctxt "QObject|"
+msgid "Minecraft Server"
+msgstr "마인크래프트 서버"
+
+#: src/launcher/ui/pages/modplatform/import_ftb/Model.cpp:278
+msgctxt "QObject|"
+msgid "Description is missing in the FTB App instance."
+msgstr "FTB App 인스턴스에 설명이 없습니다."
+
 #: src/launcher/ui/widgets/JavaSettingsWidget.cpp:290
 msgctxt "QObject|"
 msgid "The specified file either doesn't exist or is not a proper executable."
@@ -5919,6 +5958,28 @@ msgctxt "QObject|"
 msgid "Java test succeeded!<br />Platform reported: %1<br />Java version reported: %2<br />"
 msgstr "자바 테스트 성공!<br />플랫폼 보고됨: %1<br />자바 버전 보고됨: %2<br />"
 
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:114
+msgctxt "QObject|"
+msgid "<p>Your version already contains every commit in this changelog.</p>"
+msgstr ""
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:118
+msgctxt "QObject|"
+msgid "<p>Following commits were added since last update:</p>"
+msgstr "<p>다음과 같은 커밋이 지난 번 업데이트 이후로 추가되었습니다:</p>"
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:123
+#, qt-format
+msgctxt "QObject|"
+msgid "<p>Your version is too old, the changelog may be incomplete. Showing the latest %1 commits:</p>"
+msgstr ""
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:129
+#, qt-format
+msgctxt "QObject|"
+msgid "<p>You can <a href=\"%1\">look at the changes on github</a>.</p>"
+msgstr "<p> <a href=\"%1\">에서 깃헙에서의 변화를 볼 수 있습니다</a>.</p>"
+
 #: src/launcher/ui/dialogs/AboutDialog.cpp:37
 msgctxt "QObject|About Credits"
 msgid "Original Author"
@@ -5934,44 +5995,6 @@ msgctxt "QObject|About Credits"
 msgid "Patrons"
 msgstr "후원자"
 
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:102
-msgctxt "QObject|"
-msgid "<p>Following commits were added since last update:</p>"
-msgstr "<p>다음과 같은 커밋이 지난 번 업데이트 이후로 추가되었습니다:</p>"
-
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:106
-#, qt-format
-msgctxt "QObject|"
-msgid "<p>Your version is too old, the changelog may be incomplete. Showing the latest %1 commits:</p>"
-msgstr ""
-
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:112
-#, qt-format
-msgctxt "QObject|"
-msgid "<p>You can <a href=\"%1\">look at the changes on github</a>.</p>"
-msgstr "<p> <a href=\"%1\">에서 깃헙에서의 변화를 볼 수 있습니다</a>.</p>"
-
-#: src/launcher/ui/themes/SystemTheme.cpp:17
-msgctxt "QObject|"
-msgid "System"
-msgstr "시스템"
-
-#: src/launcher/ui/themes/CustomTheme.cpp:142
-#, qt-format
-msgctxt "QObject|"
-msgid "Its stylesheet (%1) is outside of its folder."
-msgstr ""
-
-#: src/launcher/ui/themes/BrightTheme.cpp:10
-msgctxt "QObject|"
-msgid "Bright"
-msgstr "밝음"
-
-#: src/launcher/ui/themes/DarkTheme.cpp:10
-msgctxt "QObject|"
-msgid "Dark"
-msgstr "어두움"
-
 #: src/launcher/DesktopIntegration_linux.cpp:60
 msgctxt "QObject|"
 msgid "This copy of MiniSkins is in a temporary folder."
@@ -5982,24 +6005,6 @@ msgstr ""
 msgctxt "QObject|"
 msgid "This copy of MiniSkins has no start script (%1)."
 msgstr ""
-
-#: src/launcher/MMCTime.cpp:31
-#, qt-format
-msgctxt "QObject|"
-msgid "%1m %2s"
-msgstr "%1분 %2초"
-
-#: src/launcher/MMCTime.cpp:35
-#, qt-format
-msgctxt "QObject|"
-msgid "%1h %2m"
-msgstr "%1시 %2분"
-
-#: src/launcher/MMCTime.cpp:37
-#, qt-format
-msgctxt "QObject|"
-msgid "%1d %2h %3m"
-msgstr "%1일 %2시 %3분"
 
 #: src/launcher/minecraft/mod/ResourcePackFolderModel.cpp:10
 msgctxt "ResourcePackFolderModel|"
@@ -6204,15 +6209,15 @@ msgctxt "ServersPage|"
 msgid "Join"
 msgstr "가입"
 
-#: src/launcher/ui/pages/instance/ServersPage.cpp:606
-msgctxt "ServersPage|"
-msgid "Context menu"
-msgstr "컨텍스트 메뉴"
-
 #: src/launcher/ui/pages/instance/ServersPage.h:46
 msgctxt "ServersPage|"
 msgid "Servers"
 msgstr "서버"
+
+#: src/launcher/ui/pages/instance/ServersPage.cpp:606
+msgctxt "ServersPage|"
+msgid "Context menu"
+msgstr "컨텍스트 메뉴"
 
 #: src/launcher/ui/setupwizard/SetupWizard.cpp:28
 msgctxt "SetupWizard|"
@@ -6465,15 +6470,15 @@ msgctxt "TechnicPage|"
 msgid "Search"
 msgstr "검색"
 
-#: src/launcher/ui/pages/modplatform/technic/TechnicPage.cpp:199
-msgctxt "TechnicPage|"
-msgid " by "
-msgstr ""
-
 #: src/launcher/ui/pages/modplatform/technic/TechnicPage.h:48
 msgctxt "TechnicPage|"
 msgid "Technic"
 msgstr "테크닉"
+
+#: src/launcher/ui/pages/modplatform/technic/TechnicPage.cpp:199
+msgctxt "TechnicPage|"
+msgid " by "
+msgstr ""
 
 #: src/launcher/minecraft/mod/TexturePackFolderModel.cpp:10
 msgctxt "TexturePackFolderModel|"
@@ -7050,11 +7055,16 @@ msgctxt "UpdateDialog|"
 msgid "<center><h1>Loading changelog...</h1></center>"
 msgstr "<center><h1>변경사항 읽는 중...</h1></center>"
 
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:134
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:149
+msgctxt "UpdateDialog|"
+msgid "<p align=\"center\"><span style=\"font-size:22pt;\">Failed to parse changelog...</span></p>"
+msgstr ""
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:157
 #, qt-format
 msgctxt "UpdateDialog|"
-msgid "<p align=\"center\" <span style=\"font-size:22pt;\">Failed to fetch changelog... Error: %1</span></p>"
-msgstr "<p align=\"center\" <span style=\"font-size:22pt;\">변경사항을 불러 오지 못했습니다... 오류: %1</span></p>"
+msgid "<p align=\"center\"><span style=\"font-size:22pt;\">Failed to fetch changelog... Error: %1</span></p>"
+msgstr ""
 
 #: src/launcher/updater/v2/Checker.cpp:262
 #, qt-format
@@ -7782,11 +7792,6 @@ msgctxt "WorldListPage|"
 msgid "Manage datapacks inside the world."
 msgstr "월드에 있는 데이터팩 관리하기."
 
-#: src/launcher/ui/pages/instance/WorldListPage.h:44
-msgctxt "WorldListPage|"
-msgid "Worlds"
-msgstr "월드"
-
 #: src/launcher/ui/pages/instance/WorldListPage.cpp:109
 msgctxt "WorldListPage|"
 msgid "Context menu"
@@ -7867,6 +7872,11 @@ msgstr "복사본을 위한 새로운 이름을 입력하세요."
 msgctxt "WorldListPage|"
 msgid "Enter a new world name."
 msgstr "새로운 월드 이름을 입력하세요."
+
+#: src/launcher/ui/pages/instance/WorldListPage.h:44
+msgctxt "WorldListPage|"
+msgid "Worlds"
+msgstr "월드"
 
 #: src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp:20
 #, qt-format

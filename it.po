@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: miniskins\n"
 "Language-Team: Italian\n"
 "Language: it_IT\n"
-"PO-Revision-Date: 2026-11-27 12:36\n"
+"PO-Revision-Date: 2026-12-11 14:16\n"
 
 #: src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp:95
 msgctxt "ATLauncher::PackInstallTask|"
@@ -356,6 +356,11 @@ msgctxt "AccountListPage|"
 msgid "Add skin site account"
 msgstr "Aggiungi account del sito della pelle"
 
+#: src/launcher/ui/pages/global/AccountListPage.h:42
+msgctxt "AccountListPage|"
+msgid "Accounts"
+msgstr "Account"
+
 #: src/launcher/ui/pages/global/AccountListPage.cpp:44
 msgctxt "AccountListPage|"
 msgid "Welcome!\n"
@@ -381,11 +386,6 @@ msgstr "Impossibile eliminare la skin corrente!"
 msgctxt "AccountListPage|"
 msgid "Please enter your skin site account email and password to add your account."
 msgstr "Inserisci l'email dell'account del sito web e la password per aggiungere il tuo account."
-
-#: src/launcher/ui/pages/global/AccountListPage.h:42
-msgctxt "AccountListPage|"
-msgid "Accounts"
-msgstr "Account"
 
 #: src/launcher/minecraft/auth/AccountTask.cpp:41
 msgctxt "AccountTask|"
@@ -1764,6 +1764,11 @@ msgctxt "ImportPage|"
 msgid "Local file or link to a direct download:"
 msgstr "File locale o collegamento a un download diretto:"
 
+#: src/launcher/ui/pages/modplatform/ImportPage.h:40
+msgctxt "ImportPage|"
+msgid "Import from zip"
+msgstr "Importa da zip"
+
 #: src/launcher/ui/pages/modplatform/ImportPage.cpp:107
 msgctxt "ImportPage|"
 msgid "Choose modpack"
@@ -1773,11 +1778,6 @@ msgstr "Scegli modpack"
 msgctxt "ImportPage|"
 msgid "Zip (*.zip *.mrpack)"
 msgstr ""
-
-#: src/launcher/ui/pages/modplatform/ImportPage.h:40
-msgctxt "ImportPage|"
-msgid "Import from zip"
-msgstr "Importa da zip"
 
 #: src/launcher/meta/Index.cpp:77
 msgctxt "Index|"
@@ -2154,6 +2154,11 @@ msgctxt "InstanceSettingsPage|"
 msgid "Singleplayer world:"
 msgstr "Mondo giocatore singolo:"
 
+#: src/launcher/ui/pages/instance/InstanceSettingsPage.h:43
+msgctxt "InstanceSettingsPage|"
+msgid "Settings"
+msgstr "Impostazioni"
+
 #: src/launcher/ui/pages/instance/InstanceSettingsPage.cpp:349
 msgctxt "InstanceSettingsPage|"
 msgid "Select a Java version"
@@ -2163,11 +2168,6 @@ msgstr "Seleziona una versione di Java"
 msgctxt "InstanceSettingsPage|"
 msgid "Find Java executable"
 msgstr "Trova l'eseguibile di Java"
-
-#: src/launcher/ui/pages/instance/InstanceSettingsPage.h:43
-msgctxt "InstanceSettingsPage|"
-msgid "Settings"
-msgstr "Impostazioni"
 
 #: src/launcher/InstanceList.cpp:863
 msgctxt "InstanceStaging|"
@@ -4460,6 +4460,11 @@ msgctxt "ModFilterPage|"
 msgid "Remove selected mods"
 msgstr ""
 
+#: src/launcher/ui/pages/global/ModFilterPage.h:37
+msgctxt "ModFilterPage|"
+msgid "Mod Lists"
+msgstr ""
+
 #: src/launcher/ui/pages/global/ModFilterPage.cpp:155
 #: src/launcher/ui/pages/global/ModFilterPage.cpp:392
 msgctxt "ModFilterPage|"
@@ -4528,11 +4533,6 @@ msgstr ""
 msgctxt "ModFilterPage|"
 msgid "Drag and drop MOD files into the table to add them to %1.\n"
 "Select the items you want to remove, then click \"Remove Selected\"."
-msgstr ""
-
-#: src/launcher/ui/pages/global/ModFilterPage.h:37
-msgctxt "ModFilterPage|"
-msgid "Mod Lists"
 msgstr ""
 
 #: src/launcher/minecraft/mod/ModFolderModel.cpp:539
@@ -5010,6 +5010,11 @@ msgctxt "ModrinthPage|"
 msgid "Version selected:"
 msgstr "Versione selezionata:"
 
+#: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.h:48
+msgctxt "ModrinthPage|"
+msgid "Modrinth"
+msgstr "Modrinto"
+
 #: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp:39
 msgctxt "ModrinthPage|"
 msgid "Sort by relevance"
@@ -5044,11 +5049,6 @@ msgstr "Impossibile ottenere i dettagli del modpack Modrinth..."
 msgctxt "ModrinthPage|"
 msgid "Loading..."
 msgstr "Caricamento..."
-
-#: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.h:48
-msgctxt "ModrinthPage|"
-msgid "Modrinth"
-msgstr "Modrinto"
 
 #: src/launcher/net/NetJob.cpp:148
 #, qt-format
@@ -5545,125 +5545,65 @@ msgctxt "ProxyPage|"
 msgid "Proxy"
 msgstr ""
 
-#: src/launcher/updater/v2/InstallController.cpp:50
+#: src/launcher/meta/BaseEntity.cpp:166
 #, qt-format
 msgctxt "QObject|"
-msgid "Couldn't make a folder for the backup of this update in:\n"
-"%1"
-msgstr ""
+msgid "Download of meta file %1"
+msgstr "Download del file metadata %1"
 
-#: src/launcher/updater/v2/InstallController.cpp:85
+#: src/launcher/meta/JsonFormat.cpp:139 src/launcher/meta/JsonFormat.cpp:152
+#: src/launcher/meta/JsonFormat.cpp:165
+msgctxt "QObject|"
+msgid "Unknown format version!"
+msgstr "Formato versione sconosciuto!"
+
+#: src/launcher/MMCTime.cpp:31
 #, qt-format
 msgctxt "QObject|"
-msgid "Couldn't update %1. Changes will be reverted.\n"
-"See the %2 log file for details."
+msgid "%1m %2s"
 msgstr ""
 
-#: src/launcher/updater/v2/InstallController.cpp:182
-msgctxt "QObject|"
-msgid "The new version didn't start or is too old and doesn't respond to startup checks."
-msgstr ""
-
-#: src/launcher/updater/v2/InstallController.cpp:206
-msgctxt "QObject|"
-msgid "Update failed!"
-msgstr "Aggiornamento fallito!"
-
-#: src/launcher/updater/v2/InstallController.cpp:210
-msgctxt "QObject|"
-msgid "Roll back to previous version?"
-msgstr ""
-
-#: src/launcher/updater/v2/InstallController.cpp:226
+#: src/launcher/MMCTime.cpp:35
 #, qt-format
 msgctxt "QObject|"
-msgid "The rollback failed too.\n"
-"You will have to repair %1 manually.\n"
-"Please let us know why and how this happened."
-msgstr "Anche il rollback ha fallito.\n"
-"%1 deve essere riparato manualmente.\n"
-"Per favore contattaci descrivendo come e perché è successo."
+msgid "%1h %2m"
+msgstr "%1o %2m"
 
-#: src/launcher/updater/v2/InstallController.cpp:229
-msgctxt "QObject|"
-msgid "Rollback failed!"
-msgstr "Reversione fallita!"
-
-#: src/launcher/updater/v2/SystemRequirements.cpp:448
+#: src/launcher/MMCTime.cpp:37
 #, qt-format
 msgctxt "QObject|"
-msgid "The build's requirements are incomplete or not understood (%1)."
-msgstr ""
+msgid "%1d %2h %3m"
+msgstr "%1g %2o %3m"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:458
-#, qt-format
+#: src/launcher/tools/MCEditTool.cpp:31
 msgctxt "QObject|"
-msgid "The build is for %1, this computer runs %2."
-msgstr ""
+msgid "Path is empty"
+msgstr "Il percorso è vuoto"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:469
-#, qt-format
+#: src/launcher/tools/MCEditTool.cpp:37 src/launcher/tools/JProfiler.cpp:105
 msgctxt "QObject|"
-msgid "The build needs a %1 processor, this computer has %2."
-msgstr ""
+msgid "Path does not exist"
+msgstr "Le chemin n'existe pasIl percorso non esiste"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:469
+#: src/launcher/tools/MCEditTool.cpp:42
 msgctxt "QObject|"
-msgid "an unknown one"
-msgstr ""
+msgid "Path does not seem to be a MCEdit path"
+msgstr "Il percorso non sembra essere un percorso di MCEdit"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:485
-#, qt-format
+#: src/launcher/tools/JProfiler.cpp:99 src/launcher/tools/JVisualVM.cpp:92
 msgctxt "QObject|"
-msgid "The build needs %1 or newer, and the version on this computer could not be found out."
-msgstr ""
+msgid "Empty path"
+msgstr "Percorso vuoto"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:489
-#, qt-format
+#: src/launcher/tools/JProfiler.cpp:110
 msgctxt "QObject|"
-msgid "The build needs %1 or newer, this computer has %2."
-msgstr ""
+msgid "Invalid JProfiler install"
+msgstr "Installazione di JProfiler invalida"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:519
-#, qt-format
+#: src/launcher/tools/JVisualVM.cpp:98
 msgctxt "QObject|"
-msgid "The build needs Qt %1 or a newer Qt %2, and the version on this computer could not be found out."
-msgstr ""
-
-#: src/launcher/updater/v2/SystemRequirements.cpp:523
-#, qt-format
-msgctxt "QObject|"
-msgid "The build needs Qt %1 or a newer Qt %2, this computer has Qt %3."
-msgstr ""
-
-#: src/launcher/updater/v2/Plan.cpp:141
-#, qt-format
-msgctxt "QObject|"
-msgid "Build %1 describes the version for this installation (%2) in a way this version can't read."
-msgstr ""
-
-#: src/launcher/updater/v2/Plan.cpp:145
-#, qt-format
-msgctxt "QObject|"
-msgid "Build %1 has no version for this installation (%2)."
-msgstr ""
-
-#: src/launcher/updater/v2/Checker.cpp:77
-msgctxt "QObject|"
-msgid "not found"
-msgstr ""
-
-#: src/launcher/updater/v2/Checker.cpp:81
-#, qt-format
-msgctxt "QObject|"
-msgid "HTTP status %1"
-msgstr ""
-
-#: src/launcher/updater/v2/Checker.cpp:83
-#, qt-format
-msgctxt "QObject|"
-msgid "network error %1"
-msgstr ""
+msgid "Invalid path to JVisualVM"
+msgstr "Percorso invalido per JVisualVM"
 
 #: src/launcher/JavaCommon.cpp:10
 msgctxt "QObject|"
@@ -5720,35 +5660,71 @@ msgctxt "QObject|"
 msgid "The specified java binary didn't work.<br />You should use the auto-detect feature, or set the path to the java executable.<br />"
 msgstr "Il binario Java specificato non funziona.<br /> Dovresti usare la funzione di auto-riconoscimento, o impostare il percorso per l'eseguibile Java.<br />"
 
-#: src/launcher/tools/JProfiler.cpp:99 src/launcher/tools/JVisualVM.cpp:92
+#: src/launcher/minecraft/auth/AccountData.cpp:440
+#, qt-format
 msgctxt "QObject|"
-msgid "Empty path"
-msgstr "Percorso vuoto"
+msgid "No profile (%1)"
+msgstr "Nessun profilo (%1)"
 
-#: src/launcher/tools/JProfiler.cpp:105 src/launcher/tools/MCEditTool.cpp:37
+#: src/launcher/minecraft/AssetsUtils.cpp:328
+#, qt-format
 msgctxt "QObject|"
-msgid "Path does not exist"
-msgstr "Le chemin n'existe pasIl percorso non esiste"
+msgid "Assets for %1"
+msgstr "Assetti per %1"
 
-#: src/launcher/tools/JProfiler.cpp:110
+#: src/launcher/minecraft/Component.cpp:250
 msgctxt "QObject|"
-msgid "Invalid JProfiler install"
-msgstr "Installazione di JProfiler invalida"
+msgid "Patch is not loaded yet."
+msgstr "Patch non ancora caricata."
 
-#: src/launcher/tools/JVisualVM.cpp:98
+#: src/launcher/minecraft/MojangVersionFormat.cpp:154
+#, qt-format
 msgctxt "QObject|"
-msgid "Invalid path to JVisualVM"
-msgstr "Percorso invalido per JVisualVM"
+msgid "processArguments is set to unknown value '%1'"
+msgstr "processArguments è impostato ad un valore sconosciuto'%1'"
 
-#: src/launcher/tools/MCEditTool.cpp:31
+#: src/launcher/minecraft/MojangVersionFormat.cpp:179
+#, qt-format
 msgctxt "QObject|"
-msgid "Path is empty"
-msgstr "Il percorso è vuoto"
+msgid "The 'minimumLauncherVersion' value of this version (%1) is higher than supported by %3 (%2). It might not work properly!"
+msgstr "Il valore 'minimumLauncherVersion' di questa versione (%1) è superiore di quello supportato da %3 (%2). Potrebbe non funzionare correttamente!"
 
-#: src/launcher/tools/MCEditTool.cpp:42
+#: src/launcher/minecraft/MojangVersionFormat.cpp:299
+#, qt-format
 msgctxt "QObject|"
-msgid "Path does not seem to be a MCEdit path"
-msgstr "Il percorso non sembra essere un percorso di MCEdit"
+msgid "Library %1 name is broken and cannot be processed."
+msgstr "Il nome della libreria %1 è corrotto e non può essere elaborato."
+
+#: src/launcher/minecraft/ProfileUtils.cpp:51
+#, qt-format
+msgctxt "QObject|"
+msgid "Invalid order file version, expected %1"
+msgstr "La versione selezionata non è valida, aspettato %1"
+
+#: src/launcher/minecraft/ProfileUtils.cpp:96
+#: src/launcher/minecraft/ProfileUtils.cpp:149
+#, qt-format
+msgctxt "QObject|"
+msgid "Unable to open the version file %1: %2."
+msgstr "Impossibile aprire il file della versione %1: %2."
+
+#: src/launcher/minecraft/ProfileUtils.cpp:117
+#, qt-format
+msgctxt "QObject|"
+msgid "Unable to process the version file %1: %2 at line %3 column %4."
+msgstr "Impossibile processare il file della versione %1: %2 alla linea %3, colonna %4."
+
+#: src/launcher/minecraft/ProfileUtils.cpp:157
+#, qt-format
+msgctxt "QObject|"
+msgid "Unable to process the version file %1."
+msgstr "Impossibile processare il file della versione %1."
+
+#: src/launcher/minecraft/PackProfile.cpp:191
+#, qt-format
+msgctxt "QObject|"
+msgid "Invalid component file version, expected %1"
+msgstr "La versione selezionata non è valida, atteso %1"
 
 #: src/launcher/minecraft/OneSixVersionFormat.cpp:162
 msgctxt "QObject|"
@@ -5785,99 +5761,125 @@ msgctxt "QObject|"
 msgid "Version file contains unsupported element '+minecraftArguments'"
 msgstr "Il file versioni contiene l'elemento non supportato '+minecraftArguments'"
 
-#: src/launcher/minecraft/Component.cpp:250
-msgctxt "QObject|"
-msgid "Patch is not loaded yet."
-msgstr "Patch non ancora caricata."
-
-#: src/launcher/minecraft/PackProfile.cpp:191
+#: src/launcher/updater/v2/Plan.cpp:141
 #, qt-format
 msgctxt "QObject|"
-msgid "Invalid component file version, expected %1"
-msgstr "La versione selezionata non è valida, atteso %1"
+msgid "Build %1 describes the version for this installation (%2) in a way this version can't read."
+msgstr ""
 
-#: src/launcher/minecraft/MojangVersionFormat.cpp:154
+#: src/launcher/updater/v2/Plan.cpp:145
 #, qt-format
 msgctxt "QObject|"
-msgid "processArguments is set to unknown value '%1'"
-msgstr "processArguments è impostato ad un valore sconosciuto'%1'"
+msgid "Build %1 has no version for this installation (%2)."
+msgstr ""
 
-#: src/launcher/minecraft/MojangVersionFormat.cpp:179
+#: src/launcher/updater/v2/Checker.cpp:77
+msgctxt "QObject|"
+msgid "not found"
+msgstr ""
+
+#: src/launcher/updater/v2/Checker.cpp:81
 #, qt-format
 msgctxt "QObject|"
-msgid "The 'minimumLauncherVersion' value of this version (%1) is higher than supported by %3 (%2). It might not work properly!"
-msgstr "Il valore 'minimumLauncherVersion' di questa versione (%1) è superiore di quello supportato da %3 (%2). Potrebbe non funzionare correttamente!"
+msgid "HTTP status %1"
+msgstr ""
 
-#: src/launcher/minecraft/MojangVersionFormat.cpp:299
+#: src/launcher/updater/v2/Checker.cpp:83
 #, qt-format
 msgctxt "QObject|"
-msgid "Library %1 name is broken and cannot be processed."
-msgstr "Il nome della libreria %1 è corrotto e non può essere elaborato."
+msgid "network error %1"
+msgstr ""
 
-#: src/launcher/minecraft/AssetsUtils.cpp:328
+#: src/launcher/updater/v2/SystemRequirements.cpp:448
 #, qt-format
 msgctxt "QObject|"
-msgid "Assets for %1"
-msgstr "Assetti per %1"
+msgid "The build's requirements are incomplete or not understood (%1)."
+msgstr ""
 
-#: src/launcher/minecraft/auth/AccountData.cpp:440
+#: src/launcher/updater/v2/SystemRequirements.cpp:458
 #, qt-format
 msgctxt "QObject|"
-msgid "No profile (%1)"
-msgstr "Nessun profilo (%1)"
+msgid "The build is for %1, this computer runs %2."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:51
+#: src/launcher/updater/v2/SystemRequirements.cpp:469
 #, qt-format
 msgctxt "QObject|"
-msgid "Invalid order file version, expected %1"
-msgstr "La versione selezionata non è valida, aspettato %1"
+msgid "The build needs a %1 processor, this computer has %2."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:96
-#: src/launcher/minecraft/ProfileUtils.cpp:149
+#: src/launcher/updater/v2/SystemRequirements.cpp:469
+msgctxt "QObject|"
+msgid "an unknown one"
+msgstr ""
+
+#: src/launcher/updater/v2/SystemRequirements.cpp:485
 #, qt-format
 msgctxt "QObject|"
-msgid "Unable to open the version file %1: %2."
-msgstr "Impossibile aprire il file della versione %1: %2."
+msgid "The build needs %1 or newer, and the version on this computer could not be found out."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:117
+#: src/launcher/updater/v2/SystemRequirements.cpp:489
 #, qt-format
 msgctxt "QObject|"
-msgid "Unable to process the version file %1: %2 at line %3 column %4."
-msgstr "Impossibile processare il file della versione %1: %2 alla linea %3, colonna %4."
+msgid "The build needs %1 or newer, this computer has %2."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:157
+#: src/launcher/updater/v2/SystemRequirements.cpp:519
 #, qt-format
 msgctxt "QObject|"
-msgid "Unable to process the version file %1."
-msgstr "Impossibile processare il file della versione %1."
+msgid "The build needs Qt %1 or a newer Qt %2, and the version on this computer could not be found out."
+msgstr ""
 
-#: src/launcher/meta/BaseEntity.cpp:166
+#: src/launcher/updater/v2/SystemRequirements.cpp:523
 #, qt-format
 msgctxt "QObject|"
-msgid "Download of meta file %1"
-msgstr "Download del file metadata %1"
+msgid "The build needs Qt %1 or a newer Qt %2, this computer has Qt %3."
+msgstr ""
 
-#: src/launcher/meta/JsonFormat.cpp:139 src/launcher/meta/JsonFormat.cpp:152
-#: src/launcher/meta/JsonFormat.cpp:165
-msgctxt "QObject|"
-msgid "Unknown format version!"
-msgstr "Formato versione sconosciuto!"
-
-#: src/launcher/ui/MainWindow.cpp:134
+#: src/launcher/updater/v2/InstallController.cpp:50
 #, qt-format
 msgctxt "QObject|"
-msgid "%1 (in use)"
-msgstr "%1 (in uso)"
+msgid "Couldn't make a folder for the backup of this update in:\n"
+"%1"
+msgstr ""
 
-#: src/launcher/ui/pages/modplatform/import_ftb/Model.cpp:278
+#: src/launcher/updater/v2/InstallController.cpp:85
+#, qt-format
 msgctxt "QObject|"
-msgid "Description is missing in the FTB App instance."
-msgstr "Descrizione mancante nell'istanza dell'FTB App."
+msgid "Couldn't update %1. Changes will be reverted.\n"
+"See the %2 log file for details."
+msgstr ""
 
-#: src/launcher/ui/pages/instance/ServersPage.cpp:32
+#: src/launcher/updater/v2/InstallController.cpp:182
 msgctxt "QObject|"
-msgid "Minecraft Server"
-msgstr "Server di Minecraft"
+msgid "The new version didn't start or is too old and doesn't respond to startup checks."
+msgstr ""
+
+#: src/launcher/updater/v2/InstallController.cpp:206
+msgctxt "QObject|"
+msgid "Update failed!"
+msgstr "Aggiornamento fallito!"
+
+#: src/launcher/updater/v2/InstallController.cpp:210
+msgctxt "QObject|"
+msgid "Roll back to previous version?"
+msgstr ""
+
+#: src/launcher/updater/v2/InstallController.cpp:226
+#, qt-format
+msgctxt "QObject|"
+msgid "The rollback failed too.\n"
+"You will have to repair %1 manually.\n"
+"Please let us know why and how this happened."
+msgstr "Anche il rollback ha fallito.\n"
+"%1 deve essere riparato manualmente.\n"
+"Per favore contattaci descrivendo come e perché è successo."
+
+#: src/launcher/updater/v2/InstallController.cpp:229
+msgctxt "QObject|"
+msgid "Rollback failed!"
+msgstr "Reversione fallita!"
 
 #: src/launcher/ui/GuiUtil.cpp:42 src/launcher/ui/GuiUtil.cpp:53
 msgctxt "QObject|"
@@ -5900,6 +5902,43 @@ msgctxt "QObject|"
 msgid "The <a href=\"%1\">link to the uploaded log</a> has been placed in your clipboard."
 msgstr "Il <a href=\"%1\">link al log caricato</a> è stato copiato negli appunti."
 
+#: src/launcher/ui/themes/SystemTheme.cpp:17
+msgctxt "QObject|"
+msgid "System"
+msgstr "Sistema"
+
+#: src/launcher/ui/themes/BrightTheme.cpp:10
+msgctxt "QObject|"
+msgid "Bright"
+msgstr "Chiaro"
+
+#: src/launcher/ui/themes/CustomTheme.cpp:142
+#, qt-format
+msgctxt "QObject|"
+msgid "Its stylesheet (%1) is outside of its folder."
+msgstr ""
+
+#: src/launcher/ui/themes/DarkTheme.cpp:10
+msgctxt "QObject|"
+msgid "Dark"
+msgstr "Scuro"
+
+#: src/launcher/ui/MainWindow.cpp:134
+#, qt-format
+msgctxt "QObject|"
+msgid "%1 (in use)"
+msgstr "%1 (in uso)"
+
+#: src/launcher/ui/pages/instance/ServersPage.cpp:32
+msgctxt "QObject|"
+msgid "Minecraft Server"
+msgstr "Server di Minecraft"
+
+#: src/launcher/ui/pages/modplatform/import_ftb/Model.cpp:278
+msgctxt "QObject|"
+msgid "Description is missing in the FTB App instance."
+msgstr "Descrizione mancante nell'istanza dell'FTB App."
+
 #: src/launcher/ui/widgets/JavaSettingsWidget.cpp:290
 msgctxt "QObject|"
 msgid "The specified file either doesn't exist or is not a proper executable."
@@ -5921,6 +5960,28 @@ msgctxt "QObject|"
 msgid "Java test succeeded!<br />Platform reported: %1<br />Java version reported: %2<br />"
 msgstr "Verfica di Java conclusa con successo!<br />Piattaforma riportata: %1<br />Versione Java riportata: %2<br />"
 
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:114
+msgctxt "QObject|"
+msgid "<p>Your version already contains every commit in this changelog.</p>"
+msgstr ""
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:118
+msgctxt "QObject|"
+msgid "<p>Following commits were added since last update:</p>"
+msgstr "<p>I seguenti commit sono stati aggiunti dall'ultimo aggiornamento:</p>"
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:123
+#, qt-format
+msgctxt "QObject|"
+msgid "<p>Your version is too old, the changelog may be incomplete. Showing the latest %1 commits:</p>"
+msgstr ""
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:129
+#, qt-format
+msgctxt "QObject|"
+msgid "<p>You can <a href=\"%1\">look at the changes on github</a>.</p>"
+msgstr "<p>Puoi <a fref=\"%1\">controllare i cambiamenti su GitHub</a>.</p>"
+
 #: src/launcher/ui/dialogs/AboutDialog.cpp:37
 msgctxt "QObject|About Credits"
 msgid "Original Author"
@@ -5936,44 +5997,6 @@ msgctxt "QObject|About Credits"
 msgid "Patrons"
 msgstr "Sostenitori"
 
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:102
-msgctxt "QObject|"
-msgid "<p>Following commits were added since last update:</p>"
-msgstr "<p>I seguenti commit sono stati aggiunti dall'ultimo aggiornamento:</p>"
-
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:106
-#, qt-format
-msgctxt "QObject|"
-msgid "<p>Your version is too old, the changelog may be incomplete. Showing the latest %1 commits:</p>"
-msgstr ""
-
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:112
-#, qt-format
-msgctxt "QObject|"
-msgid "<p>You can <a href=\"%1\">look at the changes on github</a>.</p>"
-msgstr "<p>Puoi <a fref=\"%1\">controllare i cambiamenti su GitHub</a>.</p>"
-
-#: src/launcher/ui/themes/SystemTheme.cpp:17
-msgctxt "QObject|"
-msgid "System"
-msgstr "Sistema"
-
-#: src/launcher/ui/themes/CustomTheme.cpp:142
-#, qt-format
-msgctxt "QObject|"
-msgid "Its stylesheet (%1) is outside of its folder."
-msgstr ""
-
-#: src/launcher/ui/themes/BrightTheme.cpp:10
-msgctxt "QObject|"
-msgid "Bright"
-msgstr "Chiaro"
-
-#: src/launcher/ui/themes/DarkTheme.cpp:10
-msgctxt "QObject|"
-msgid "Dark"
-msgstr "Scuro"
-
 #: src/launcher/DesktopIntegration_linux.cpp:60
 msgctxt "QObject|"
 msgid "This copy of MiniSkins is in a temporary folder."
@@ -5984,24 +6007,6 @@ msgstr ""
 msgctxt "QObject|"
 msgid "This copy of MiniSkins has no start script (%1)."
 msgstr ""
-
-#: src/launcher/MMCTime.cpp:31
-#, qt-format
-msgctxt "QObject|"
-msgid "%1m %2s"
-msgstr ""
-
-#: src/launcher/MMCTime.cpp:35
-#, qt-format
-msgctxt "QObject|"
-msgid "%1h %2m"
-msgstr "%1o %2m"
-
-#: src/launcher/MMCTime.cpp:37
-#, qt-format
-msgctxt "QObject|"
-msgid "%1d %2h %3m"
-msgstr "%1g %2o %3m"
 
 #: src/launcher/minecraft/mod/ResourcePackFolderModel.cpp:10
 msgctxt "ResourcePackFolderModel|"
@@ -6206,15 +6211,15 @@ msgctxt "ServersPage|"
 msgid "Join"
 msgstr "Entra"
 
-#: src/launcher/ui/pages/instance/ServersPage.cpp:606
-msgctxt "ServersPage|"
-msgid "Context menu"
-msgstr "Menu contestuale"
-
 #: src/launcher/ui/pages/instance/ServersPage.h:46
 msgctxt "ServersPage|"
 msgid "Servers"
 msgstr "Server"
+
+#: src/launcher/ui/pages/instance/ServersPage.cpp:606
+msgctxt "ServersPage|"
+msgid "Context menu"
+msgstr "Menu contestuale"
 
 #: src/launcher/ui/setupwizard/SetupWizard.cpp:28
 msgctxt "SetupWizard|"
@@ -6467,15 +6472,15 @@ msgctxt "TechnicPage|"
 msgid "Search"
 msgstr "Cerca"
 
-#: src/launcher/ui/pages/modplatform/technic/TechnicPage.cpp:199
-msgctxt "TechnicPage|"
-msgid " by "
-msgstr " da "
-
 #: src/launcher/ui/pages/modplatform/technic/TechnicPage.h:48
 msgctxt "TechnicPage|"
 msgid "Technic"
 msgstr "Tecnico"
+
+#: src/launcher/ui/pages/modplatform/technic/TechnicPage.cpp:199
+msgctxt "TechnicPage|"
+msgid " by "
+msgstr " da "
 
 #: src/launcher/minecraft/mod/TexturePackFolderModel.cpp:10
 msgctxt "TexturePackFolderModel|"
@@ -7052,11 +7057,16 @@ msgctxt "UpdateDialog|"
 msgid "<center><h1>Loading changelog...</h1></center>"
 msgstr "<center><h1>Caricamento changelog...</h1></center>"
 
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:134
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:149
+msgctxt "UpdateDialog|"
+msgid "<p align=\"center\"><span style=\"font-size:22pt;\">Failed to parse changelog...</span></p>"
+msgstr ""
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:157
 #, qt-format
 msgctxt "UpdateDialog|"
-msgid "<p align=\"center\" <span style=\"font-size:22pt;\">Failed to fetch changelog... Error: %1</span></p>"
-msgstr "<p align=\"center\" <span style=\"font-size:22pt;\">Impossibile scaricare il changelog... Errore: %1</span></p>"
+msgid "<p align=\"center\"><span style=\"font-size:22pt;\">Failed to fetch changelog... Error: %1</span></p>"
+msgstr ""
 
 #: src/launcher/updater/v2/Checker.cpp:262
 #, qt-format
@@ -7784,11 +7794,6 @@ msgctxt "WorldListPage|"
 msgid "Manage datapacks inside the world."
 msgstr "Gestisci i datapack del mondo."
 
-#: src/launcher/ui/pages/instance/WorldListPage.h:44
-msgctxt "WorldListPage|"
-msgid "Worlds"
-msgstr "Mondi"
-
 #: src/launcher/ui/pages/instance/WorldListPage.cpp:109
 msgctxt "WorldListPage|"
 msgid "Context menu"
@@ -7869,6 +7874,11 @@ msgstr "Inserisci il nome della copia."
 msgctxt "WorldListPage|"
 msgid "Enter a new world name."
 msgstr "Inserisci il nome del nuovo mondo."
+
+#: src/launcher/ui/pages/instance/WorldListPage.h:44
+msgctxt "WorldListPage|"
+msgid "Worlds"
+msgstr "Mondi"
 
 #: src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp:20
 #, qt-format

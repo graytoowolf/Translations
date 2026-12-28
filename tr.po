@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: miniskins\n"
 "Language-Team: Turkish\n"
 "Language: tr_TR\n"
-"PO-Revision-Date: 2026-11-27 12:37\n"
+"PO-Revision-Date: 2026-12-11 14:17\n"
 
 #: src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp:95
 msgctxt "ATLauncher::PackInstallTask|"
@@ -356,6 +356,11 @@ msgctxt "AccountListPage|"
 msgid "Add skin site account"
 msgstr ""
 
+#: src/launcher/ui/pages/global/AccountListPage.h:42
+msgctxt "AccountListPage|"
+msgid "Accounts"
+msgstr "Hesaplar"
+
 #: src/launcher/ui/pages/global/AccountListPage.cpp:44
 msgctxt "AccountListPage|"
 msgid "Welcome!\n"
@@ -381,11 +386,6 @@ msgstr "Mevcut skin silinemedi!"
 msgctxt "AccountListPage|"
 msgid "Please enter your skin site account email and password to add your account."
 msgstr ""
-
-#: src/launcher/ui/pages/global/AccountListPage.h:42
-msgctxt "AccountListPage|"
-msgid "Accounts"
-msgstr "Hesaplar"
 
 #: src/launcher/minecraft/auth/AccountTask.cpp:41
 msgctxt "AccountTask|"
@@ -1764,6 +1764,11 @@ msgctxt "ImportPage|"
 msgid "Local file or link to a direct download:"
 msgstr "Direkt indirme için yerel dosya veya bağlantı:"
 
+#: src/launcher/ui/pages/modplatform/ImportPage.h:40
+msgctxt "ImportPage|"
+msgid "Import from zip"
+msgstr "ZIP'ten içeri aktar"
+
 #: src/launcher/ui/pages/modplatform/ImportPage.cpp:107
 msgctxt "ImportPage|"
 msgid "Choose modpack"
@@ -1773,11 +1778,6 @@ msgstr "Mod paketi seçin"
 msgctxt "ImportPage|"
 msgid "Zip (*.zip *.mrpack)"
 msgstr ""
-
-#: src/launcher/ui/pages/modplatform/ImportPage.h:40
-msgctxt "ImportPage|"
-msgid "Import from zip"
-msgstr "ZIP'ten içeri aktar"
 
 #: src/launcher/meta/Index.cpp:77
 msgctxt "Index|"
@@ -2154,6 +2154,11 @@ msgctxt "InstanceSettingsPage|"
 msgid "Singleplayer world:"
 msgstr "Tek oyunculu dünya:"
 
+#: src/launcher/ui/pages/instance/InstanceSettingsPage.h:43
+msgctxt "InstanceSettingsPage|"
+msgid "Settings"
+msgstr "Ayarlar"
+
 #: src/launcher/ui/pages/instance/InstanceSettingsPage.cpp:349
 msgctxt "InstanceSettingsPage|"
 msgid "Select a Java version"
@@ -2163,11 +2168,6 @@ msgstr "Bir Java sürümü seç"
 msgctxt "InstanceSettingsPage|"
 msgid "Find Java executable"
 msgstr "Çalıştırılabilir Java'yı bul"
-
-#: src/launcher/ui/pages/instance/InstanceSettingsPage.h:43
-msgctxt "InstanceSettingsPage|"
-msgid "Settings"
-msgstr "Ayarlar"
 
 #: src/launcher/InstanceList.cpp:863
 msgctxt "InstanceStaging|"
@@ -4456,6 +4456,11 @@ msgctxt "ModFilterPage|"
 msgid "Remove selected mods"
 msgstr ""
 
+#: src/launcher/ui/pages/global/ModFilterPage.h:37
+msgctxt "ModFilterPage|"
+msgid "Mod Lists"
+msgstr ""
+
 #: src/launcher/ui/pages/global/ModFilterPage.cpp:155
 #: src/launcher/ui/pages/global/ModFilterPage.cpp:392
 msgctxt "ModFilterPage|"
@@ -4524,11 +4529,6 @@ msgstr ""
 msgctxt "ModFilterPage|"
 msgid "Drag and drop MOD files into the table to add them to %1.\n"
 "Select the items you want to remove, then click \"Remove Selected\"."
-msgstr ""
-
-#: src/launcher/ui/pages/global/ModFilterPage.h:37
-msgctxt "ModFilterPage|"
-msgid "Mod Lists"
 msgstr ""
 
 #: src/launcher/minecraft/mod/ModFolderModel.cpp:539
@@ -5006,6 +5006,11 @@ msgctxt "ModrinthPage|"
 msgid "Version selected:"
 msgstr "Seçili sürüm:"
 
+#: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.h:48
+msgctxt "ModrinthPage|"
+msgid "Modrinth"
+msgstr ""
+
 #: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp:39
 msgctxt "ModrinthPage|"
 msgid "Sort by relevance"
@@ -5040,11 +5045,6 @@ msgstr "Modrinth mod paketi detayları edinilemedi..."
 msgctxt "ModrinthPage|"
 msgid "Loading..."
 msgstr "Yükleniyor..."
-
-#: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.h:48
-msgctxt "ModrinthPage|"
-msgid "Modrinth"
-msgstr ""
 
 #: src/launcher/net/NetJob.cpp:148
 #, qt-format
@@ -5541,125 +5541,65 @@ msgctxt "ProxyPage|"
 msgid "Proxy"
 msgstr "Vekil Sunucu"
 
-#: src/launcher/updater/v2/InstallController.cpp:50
+#: src/launcher/meta/BaseEntity.cpp:166
 #, qt-format
 msgctxt "QObject|"
-msgid "Couldn't make a folder for the backup of this update in:\n"
-"%1"
-msgstr ""
+msgid "Download of meta file %1"
+msgstr "Meta dosyası indirmesi: %1"
 
-#: src/launcher/updater/v2/InstallController.cpp:85
+#: src/launcher/meta/JsonFormat.cpp:139 src/launcher/meta/JsonFormat.cpp:152
+#: src/launcher/meta/JsonFormat.cpp:165
+msgctxt "QObject|"
+msgid "Unknown format version!"
+msgstr "Bilinmeyen format sürümü!"
+
+#: src/launcher/MMCTime.cpp:31
 #, qt-format
 msgctxt "QObject|"
-msgid "Couldn't update %1. Changes will be reverted.\n"
-"See the %2 log file for details."
-msgstr ""
+msgid "%1m %2s"
+msgstr "%1d %2sn"
 
-#: src/launcher/updater/v2/InstallController.cpp:182
-msgctxt "QObject|"
-msgid "The new version didn't start or is too old and doesn't respond to startup checks."
-msgstr ""
-
-#: src/launcher/updater/v2/InstallController.cpp:206
-msgctxt "QObject|"
-msgid "Update failed!"
-msgstr "Güncelleme başarısız!"
-
-#: src/launcher/updater/v2/InstallController.cpp:210
-msgctxt "QObject|"
-msgid "Roll back to previous version?"
-msgstr ""
-
-#: src/launcher/updater/v2/InstallController.cpp:226
+#: src/launcher/MMCTime.cpp:35
 #, qt-format
 msgctxt "QObject|"
-msgid "The rollback failed too.\n"
-"You will have to repair %1 manually.\n"
-"Please let us know why and how this happened."
-msgstr "Geriye dönme de başarısız.\n"
-"%1'yi elle onarmak zorundasınız.\n"
-"Lütfen bunun neden ve nasıl olduğunu bize anlatın."
+msgid "%1h %2m"
+msgstr "%1s %2d"
 
-#: src/launcher/updater/v2/InstallController.cpp:229
-msgctxt "QObject|"
-msgid "Rollback failed!"
-msgstr "Geriye dönme başarısız oldu!"
-
-#: src/launcher/updater/v2/SystemRequirements.cpp:448
+#: src/launcher/MMCTime.cpp:37
 #, qt-format
 msgctxt "QObject|"
-msgid "The build's requirements are incomplete or not understood (%1)."
-msgstr ""
+msgid "%1d %2h %3m"
+msgstr "%1g %2s %d"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:458
-#, qt-format
+#: src/launcher/tools/MCEditTool.cpp:31
 msgctxt "QObject|"
-msgid "The build is for %1, this computer runs %2."
-msgstr ""
+msgid "Path is empty"
+msgstr "Dizin yolu boş"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:469
-#, qt-format
+#: src/launcher/tools/MCEditTool.cpp:37 src/launcher/tools/JProfiler.cpp:105
 msgctxt "QObject|"
-msgid "The build needs a %1 processor, this computer has %2."
-msgstr ""
+msgid "Path does not exist"
+msgstr "Böyle bir dizin yolu yok"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:469
+#: src/launcher/tools/MCEditTool.cpp:42
 msgctxt "QObject|"
-msgid "an unknown one"
-msgstr ""
+msgid "Path does not seem to be a MCEdit path"
+msgstr "Bu dizin yolu, MCEdit dizin yolu gibi görünmüyor"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:485
-#, qt-format
+#: src/launcher/tools/JProfiler.cpp:99 src/launcher/tools/JVisualVM.cpp:92
 msgctxt "QObject|"
-msgid "The build needs %1 or newer, and the version on this computer could not be found out."
-msgstr ""
+msgid "Empty path"
+msgstr "Boş dizin yolu"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:489
-#, qt-format
+#: src/launcher/tools/JProfiler.cpp:110
 msgctxt "QObject|"
-msgid "The build needs %1 or newer, this computer has %2."
-msgstr ""
+msgid "Invalid JProfiler install"
+msgstr "Geçersiz JProfiler yükelemesi"
 
-#: src/launcher/updater/v2/SystemRequirements.cpp:519
-#, qt-format
+#: src/launcher/tools/JVisualVM.cpp:98
 msgctxt "QObject|"
-msgid "The build needs Qt %1 or a newer Qt %2, and the version on this computer could not be found out."
-msgstr ""
-
-#: src/launcher/updater/v2/SystemRequirements.cpp:523
-#, qt-format
-msgctxt "QObject|"
-msgid "The build needs Qt %1 or a newer Qt %2, this computer has Qt %3."
-msgstr ""
-
-#: src/launcher/updater/v2/Plan.cpp:141
-#, qt-format
-msgctxt "QObject|"
-msgid "Build %1 describes the version for this installation (%2) in a way this version can't read."
-msgstr ""
-
-#: src/launcher/updater/v2/Plan.cpp:145
-#, qt-format
-msgctxt "QObject|"
-msgid "Build %1 has no version for this installation (%2)."
-msgstr ""
-
-#: src/launcher/updater/v2/Checker.cpp:77
-msgctxt "QObject|"
-msgid "not found"
-msgstr ""
-
-#: src/launcher/updater/v2/Checker.cpp:81
-#, qt-format
-msgctxt "QObject|"
-msgid "HTTP status %1"
-msgstr ""
-
-#: src/launcher/updater/v2/Checker.cpp:83
-#, qt-format
-msgctxt "QObject|"
-msgid "network error %1"
-msgstr ""
+msgid "Invalid path to JVisualVM"
+msgstr "Geçersiz JVisualVM dizin yolu"
 
 #: src/launcher/JavaCommon.cpp:10
 msgctxt "QObject|"
@@ -5715,35 +5655,71 @@ msgctxt "QObject|"
 msgid "The specified java binary didn't work.<br />You should use the auto-detect feature, or set the path to the java executable.<br />"
 msgstr "Belirlenmiş Java konumu çalışmadı.<br />Daha iyi sonuçlar için otomatik bulma özelliğini kullanabilir veya Java programına dizin yolu ayarlayın.<br />"
 
-#: src/launcher/tools/JProfiler.cpp:99 src/launcher/tools/JVisualVM.cpp:92
+#: src/launcher/minecraft/auth/AccountData.cpp:440
+#, qt-format
 msgctxt "QObject|"
-msgid "Empty path"
-msgstr "Boş dizin yolu"
+msgid "No profile (%1)"
+msgstr "Profil yok (%1)"
 
-#: src/launcher/tools/JProfiler.cpp:105 src/launcher/tools/MCEditTool.cpp:37
+#: src/launcher/minecraft/AssetsUtils.cpp:328
+#, qt-format
 msgctxt "QObject|"
-msgid "Path does not exist"
-msgstr "Böyle bir dizin yolu yok"
+msgid "Assets for %1"
+msgstr "%1 için varlıklar"
 
-#: src/launcher/tools/JProfiler.cpp:110
+#: src/launcher/minecraft/Component.cpp:250
 msgctxt "QObject|"
-msgid "Invalid JProfiler install"
-msgstr "Geçersiz JProfiler yükelemesi"
+msgid "Patch is not loaded yet."
+msgstr "Yama henüz yüklenmemiş."
 
-#: src/launcher/tools/JVisualVM.cpp:98
+#: src/launcher/minecraft/MojangVersionFormat.cpp:154
+#, qt-format
 msgctxt "QObject|"
-msgid "Invalid path to JVisualVM"
-msgstr "Geçersiz JVisualVM dizin yolu"
+msgid "processArguments is set to unknown value '%1'"
+msgstr "processArguments bilinmeyen (%1) değerine atanmış"
 
-#: src/launcher/tools/MCEditTool.cpp:31
+#: src/launcher/minecraft/MojangVersionFormat.cpp:179
+#, qt-format
 msgctxt "QObject|"
-msgid "Path is empty"
-msgstr "Dizin yolu boş"
+msgid "The 'minimumLauncherVersion' value of this version (%1) is higher than supported by %3 (%2). It might not work properly!"
+msgstr "Bu sürüm için 'minimumLauncherVersion' değeri (%1) %3'nin desteklediğinden (%2) daha fazla. Sürüm düzgün çalışmayabilir!"
 
-#: src/launcher/tools/MCEditTool.cpp:42
+#: src/launcher/minecraft/MojangVersionFormat.cpp:299
+#, qt-format
 msgctxt "QObject|"
-msgid "Path does not seem to be a MCEdit path"
-msgstr "Bu dizin yolu, MCEdit dizin yolu gibi görünmüyor"
+msgid "Library %1 name is broken and cannot be processed."
+msgstr "Kitaplık %1 ismi bozuk ve işlenemiyor."
+
+#: src/launcher/minecraft/ProfileUtils.cpp:51
+#, qt-format
+msgctxt "QObject|"
+msgid "Invalid order file version, expected %1"
+msgstr "Geçersiz dosya sürümü, beklenen %1"
+
+#: src/launcher/minecraft/ProfileUtils.cpp:96
+#: src/launcher/minecraft/ProfileUtils.cpp:149
+#, qt-format
+msgctxt "QObject|"
+msgid "Unable to open the version file %1: %2."
+msgstr "Sürüm dosyası %1 açılamadı: %2."
+
+#: src/launcher/minecraft/ProfileUtils.cpp:117
+#, qt-format
+msgctxt "QObject|"
+msgid "Unable to process the version file %1: %2 at line %3 column %4."
+msgstr "Sürüm dosyası %1 işlenemiyor: %2, %3 'üncü satır %4 'inci sütun."
+
+#: src/launcher/minecraft/ProfileUtils.cpp:157
+#, qt-format
+msgctxt "QObject|"
+msgid "Unable to process the version file %1."
+msgstr "Sürüm dosyası işlenemiyor %1."
+
+#: src/launcher/minecraft/PackProfile.cpp:191
+#, qt-format
+msgctxt "QObject|"
+msgid "Invalid component file version, expected %1"
+msgstr "Geçersiz bileşen dosya sürümü, %1 bekleniyor"
 
 #: src/launcher/minecraft/OneSixVersionFormat.cpp:162
 msgctxt "QObject|"
@@ -5780,99 +5756,125 @@ msgctxt "QObject|"
 msgid "Version file contains unsupported element '+minecraftArguments'"
 msgstr "Sürüm dosyası desteklenmeyen element içeriyor: '+minecraftArguments'"
 
-#: src/launcher/minecraft/Component.cpp:250
-msgctxt "QObject|"
-msgid "Patch is not loaded yet."
-msgstr "Yama henüz yüklenmemiş."
-
-#: src/launcher/minecraft/PackProfile.cpp:191
+#: src/launcher/updater/v2/Plan.cpp:141
 #, qt-format
 msgctxt "QObject|"
-msgid "Invalid component file version, expected %1"
-msgstr "Geçersiz bileşen dosya sürümü, %1 bekleniyor"
+msgid "Build %1 describes the version for this installation (%2) in a way this version can't read."
+msgstr ""
 
-#: src/launcher/minecraft/MojangVersionFormat.cpp:154
+#: src/launcher/updater/v2/Plan.cpp:145
 #, qt-format
 msgctxt "QObject|"
-msgid "processArguments is set to unknown value '%1'"
-msgstr "processArguments bilinmeyen (%1) değerine atanmış"
+msgid "Build %1 has no version for this installation (%2)."
+msgstr ""
 
-#: src/launcher/minecraft/MojangVersionFormat.cpp:179
+#: src/launcher/updater/v2/Checker.cpp:77
+msgctxt "QObject|"
+msgid "not found"
+msgstr ""
+
+#: src/launcher/updater/v2/Checker.cpp:81
 #, qt-format
 msgctxt "QObject|"
-msgid "The 'minimumLauncherVersion' value of this version (%1) is higher than supported by %3 (%2). It might not work properly!"
-msgstr "Bu sürüm için 'minimumLauncherVersion' değeri (%1) %3'nin desteklediğinden (%2) daha fazla. Sürüm düzgün çalışmayabilir!"
+msgid "HTTP status %1"
+msgstr ""
 
-#: src/launcher/minecraft/MojangVersionFormat.cpp:299
+#: src/launcher/updater/v2/Checker.cpp:83
 #, qt-format
 msgctxt "QObject|"
-msgid "Library %1 name is broken and cannot be processed."
-msgstr "Kitaplık %1 ismi bozuk ve işlenemiyor."
+msgid "network error %1"
+msgstr ""
 
-#: src/launcher/minecraft/AssetsUtils.cpp:328
+#: src/launcher/updater/v2/SystemRequirements.cpp:448
 #, qt-format
 msgctxt "QObject|"
-msgid "Assets for %1"
-msgstr "%1 için varlıklar"
+msgid "The build's requirements are incomplete or not understood (%1)."
+msgstr ""
 
-#: src/launcher/minecraft/auth/AccountData.cpp:440
+#: src/launcher/updater/v2/SystemRequirements.cpp:458
 #, qt-format
 msgctxt "QObject|"
-msgid "No profile (%1)"
-msgstr "Profil yok (%1)"
+msgid "The build is for %1, this computer runs %2."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:51
+#: src/launcher/updater/v2/SystemRequirements.cpp:469
 #, qt-format
 msgctxt "QObject|"
-msgid "Invalid order file version, expected %1"
-msgstr "Geçersiz dosya sürümü, beklenen %1"
+msgid "The build needs a %1 processor, this computer has %2."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:96
-#: src/launcher/minecraft/ProfileUtils.cpp:149
+#: src/launcher/updater/v2/SystemRequirements.cpp:469
+msgctxt "QObject|"
+msgid "an unknown one"
+msgstr ""
+
+#: src/launcher/updater/v2/SystemRequirements.cpp:485
 #, qt-format
 msgctxt "QObject|"
-msgid "Unable to open the version file %1: %2."
-msgstr "Sürüm dosyası %1 açılamadı: %2."
+msgid "The build needs %1 or newer, and the version on this computer could not be found out."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:117
+#: src/launcher/updater/v2/SystemRequirements.cpp:489
 #, qt-format
 msgctxt "QObject|"
-msgid "Unable to process the version file %1: %2 at line %3 column %4."
-msgstr "Sürüm dosyası %1 işlenemiyor: %2, %3 'üncü satır %4 'inci sütun."
+msgid "The build needs %1 or newer, this computer has %2."
+msgstr ""
 
-#: src/launcher/minecraft/ProfileUtils.cpp:157
+#: src/launcher/updater/v2/SystemRequirements.cpp:519
 #, qt-format
 msgctxt "QObject|"
-msgid "Unable to process the version file %1."
-msgstr "Sürüm dosyası işlenemiyor %1."
+msgid "The build needs Qt %1 or a newer Qt %2, and the version on this computer could not be found out."
+msgstr ""
 
-#: src/launcher/meta/BaseEntity.cpp:166
+#: src/launcher/updater/v2/SystemRequirements.cpp:523
 #, qt-format
 msgctxt "QObject|"
-msgid "Download of meta file %1"
-msgstr "Meta dosyası indirmesi: %1"
+msgid "The build needs Qt %1 or a newer Qt %2, this computer has Qt %3."
+msgstr ""
 
-#: src/launcher/meta/JsonFormat.cpp:139 src/launcher/meta/JsonFormat.cpp:152
-#: src/launcher/meta/JsonFormat.cpp:165
-msgctxt "QObject|"
-msgid "Unknown format version!"
-msgstr "Bilinmeyen format sürümü!"
-
-#: src/launcher/ui/MainWindow.cpp:134
+#: src/launcher/updater/v2/InstallController.cpp:50
 #, qt-format
 msgctxt "QObject|"
-msgid "%1 (in use)"
-msgstr "%1 (kullanımda)"
+msgid "Couldn't make a folder for the backup of this update in:\n"
+"%1"
+msgstr ""
 
-#: src/launcher/ui/pages/modplatform/import_ftb/Model.cpp:278
+#: src/launcher/updater/v2/InstallController.cpp:85
+#, qt-format
 msgctxt "QObject|"
-msgid "Description is missing in the FTB App instance."
-msgstr "FTB Uygulama profilinde tanım eksik."
+msgid "Couldn't update %1. Changes will be reverted.\n"
+"See the %2 log file for details."
+msgstr ""
 
-#: src/launcher/ui/pages/instance/ServersPage.cpp:32
+#: src/launcher/updater/v2/InstallController.cpp:182
 msgctxt "QObject|"
-msgid "Minecraft Server"
-msgstr "Minecraft Sunucusu"
+msgid "The new version didn't start or is too old and doesn't respond to startup checks."
+msgstr ""
+
+#: src/launcher/updater/v2/InstallController.cpp:206
+msgctxt "QObject|"
+msgid "Update failed!"
+msgstr "Güncelleme başarısız!"
+
+#: src/launcher/updater/v2/InstallController.cpp:210
+msgctxt "QObject|"
+msgid "Roll back to previous version?"
+msgstr ""
+
+#: src/launcher/updater/v2/InstallController.cpp:226
+#, qt-format
+msgctxt "QObject|"
+msgid "The rollback failed too.\n"
+"You will have to repair %1 manually.\n"
+"Please let us know why and how this happened."
+msgstr "Geriye dönme de başarısız.\n"
+"%1'yi elle onarmak zorundasınız.\n"
+"Lütfen bunun neden ve nasıl olduğunu bize anlatın."
+
+#: src/launcher/updater/v2/InstallController.cpp:229
+msgctxt "QObject|"
+msgid "Rollback failed!"
+msgstr "Geriye dönme başarısız oldu!"
 
 #: src/launcher/ui/GuiUtil.cpp:42 src/launcher/ui/GuiUtil.cpp:53
 msgctxt "QObject|"
@@ -5895,6 +5897,43 @@ msgctxt "QObject|"
 msgid "The <a href=\"%1\">link to the uploaded log</a> has been placed in your clipboard."
 msgstr "<a href=\"%1\">Yüklenmiş sistem kaydına giden bağlantı</a> panoya kopyalandı."
 
+#: src/launcher/ui/themes/SystemTheme.cpp:17
+msgctxt "QObject|"
+msgid "System"
+msgstr "Sistem"
+
+#: src/launcher/ui/themes/BrightTheme.cpp:10
+msgctxt "QObject|"
+msgid "Bright"
+msgstr "Açık"
+
+#: src/launcher/ui/themes/CustomTheme.cpp:142
+#, qt-format
+msgctxt "QObject|"
+msgid "Its stylesheet (%1) is outside of its folder."
+msgstr ""
+
+#: src/launcher/ui/themes/DarkTheme.cpp:10
+msgctxt "QObject|"
+msgid "Dark"
+msgstr "Karanlık"
+
+#: src/launcher/ui/MainWindow.cpp:134
+#, qt-format
+msgctxt "QObject|"
+msgid "%1 (in use)"
+msgstr "%1 (kullanımda)"
+
+#: src/launcher/ui/pages/instance/ServersPage.cpp:32
+msgctxt "QObject|"
+msgid "Minecraft Server"
+msgstr "Minecraft Sunucusu"
+
+#: src/launcher/ui/pages/modplatform/import_ftb/Model.cpp:278
+msgctxt "QObject|"
+msgid "Description is missing in the FTB App instance."
+msgstr "FTB Uygulama profilinde tanım eksik."
+
 #: src/launcher/ui/widgets/JavaSettingsWidget.cpp:290
 msgctxt "QObject|"
 msgid "The specified file either doesn't exist or is not a proper executable."
@@ -5916,6 +5955,28 @@ msgctxt "QObject|"
 msgid "Java test succeeded!<br />Platform reported: %1<br />Java version reported: %2<br />"
 msgstr "Java testi başarılı!<br />Rapor edilen platform: %1<br />Rapor edilen Java sürümü: %2<br />"
 
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:114
+msgctxt "QObject|"
+msgid "<p>Your version already contains every commit in this changelog.</p>"
+msgstr ""
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:118
+msgctxt "QObject|"
+msgid "<p>Following commits were added since last update:</p>"
+msgstr "<p>Alttaki commit'ler en son güncellemeyle eklenenler:</p>"
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:123
+#, qt-format
+msgctxt "QObject|"
+msgid "<p>Your version is too old, the changelog may be incomplete. Showing the latest %1 commits:</p>"
+msgstr ""
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:129
+#, qt-format
+msgctxt "QObject|"
+msgid "<p>You can <a href=\"%1\">look at the changes on github</a>.</p>"
+msgstr "<p>Değişikliklere <a href=\"%1\">GitHub'tan</a> bakabilirsiniz..</p>"
+
 #: src/launcher/ui/dialogs/AboutDialog.cpp:37
 msgctxt "QObject|About Credits"
 msgid "Original Author"
@@ -5931,44 +5992,6 @@ msgctxt "QObject|About Credits"
 msgid "Patrons"
 msgstr "Patronlar"
 
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:102
-msgctxt "QObject|"
-msgid "<p>Following commits were added since last update:</p>"
-msgstr "<p>Alttaki commit'ler en son güncellemeyle eklenenler:</p>"
-
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:106
-#, qt-format
-msgctxt "QObject|"
-msgid "<p>Your version is too old, the changelog may be incomplete. Showing the latest %1 commits:</p>"
-msgstr ""
-
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:112
-#, qt-format
-msgctxt "QObject|"
-msgid "<p>You can <a href=\"%1\">look at the changes on github</a>.</p>"
-msgstr "<p>Değişikliklere <a href=\"%1\">GitHub'tan</a> bakabilirsiniz..</p>"
-
-#: src/launcher/ui/themes/SystemTheme.cpp:17
-msgctxt "QObject|"
-msgid "System"
-msgstr "Sistem"
-
-#: src/launcher/ui/themes/CustomTheme.cpp:142
-#, qt-format
-msgctxt "QObject|"
-msgid "Its stylesheet (%1) is outside of its folder."
-msgstr ""
-
-#: src/launcher/ui/themes/BrightTheme.cpp:10
-msgctxt "QObject|"
-msgid "Bright"
-msgstr "Açık"
-
-#: src/launcher/ui/themes/DarkTheme.cpp:10
-msgctxt "QObject|"
-msgid "Dark"
-msgstr "Karanlık"
-
 #: src/launcher/DesktopIntegration_linux.cpp:60
 msgctxt "QObject|"
 msgid "This copy of MiniSkins is in a temporary folder."
@@ -5979,24 +6002,6 @@ msgstr ""
 msgctxt "QObject|"
 msgid "This copy of MiniSkins has no start script (%1)."
 msgstr ""
-
-#: src/launcher/MMCTime.cpp:31
-#, qt-format
-msgctxt "QObject|"
-msgid "%1m %2s"
-msgstr "%1d %2sn"
-
-#: src/launcher/MMCTime.cpp:35
-#, qt-format
-msgctxt "QObject|"
-msgid "%1h %2m"
-msgstr "%1s %2d"
-
-#: src/launcher/MMCTime.cpp:37
-#, qt-format
-msgctxt "QObject|"
-msgid "%1d %2h %3m"
-msgstr "%1g %2s %d"
 
 #: src/launcher/minecraft/mod/ResourcePackFolderModel.cpp:10
 msgctxt "ResourcePackFolderModel|"
@@ -6201,15 +6206,15 @@ msgctxt "ServersPage|"
 msgid "Join"
 msgstr "Katıl"
 
-#: src/launcher/ui/pages/instance/ServersPage.cpp:606
-msgctxt "ServersPage|"
-msgid "Context menu"
-msgstr "İçerik menüsü"
-
 #: src/launcher/ui/pages/instance/ServersPage.h:46
 msgctxt "ServersPage|"
 msgid "Servers"
 msgstr "Sunucular"
+
+#: src/launcher/ui/pages/instance/ServersPage.cpp:606
+msgctxt "ServersPage|"
+msgid "Context menu"
+msgstr "İçerik menüsü"
 
 #: src/launcher/ui/setupwizard/SetupWizard.cpp:28
 msgctxt "SetupWizard|"
@@ -6462,15 +6467,15 @@ msgctxt "TechnicPage|"
 msgid "Search"
 msgstr "Ara"
 
-#: src/launcher/ui/pages/modplatform/technic/TechnicPage.cpp:199
-msgctxt "TechnicPage|"
-msgid " by "
-msgstr " tarafından "
-
 #: src/launcher/ui/pages/modplatform/technic/TechnicPage.h:48
 msgctxt "TechnicPage|"
 msgid "Technic"
 msgstr ""
+
+#: src/launcher/ui/pages/modplatform/technic/TechnicPage.cpp:199
+msgctxt "TechnicPage|"
+msgid " by "
+msgstr " tarafından "
 
 #: src/launcher/minecraft/mod/TexturePackFolderModel.cpp:10
 msgctxt "TexturePackFolderModel|"
@@ -7047,11 +7052,16 @@ msgctxt "UpdateDialog|"
 msgid "<center><h1>Loading changelog...</h1></center>"
 msgstr "<center><h1>Değişiklik listesi yükleniyor...</h1></center>"
 
-#: src/launcher/ui/dialogs/UpdateDialog.cpp:134
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:149
+msgctxt "UpdateDialog|"
+msgid "<p align=\"center\"><span style=\"font-size:22pt;\">Failed to parse changelog...</span></p>"
+msgstr ""
+
+#: src/launcher/ui/dialogs/UpdateDialog.cpp:157
 #, qt-format
 msgctxt "UpdateDialog|"
-msgid "<p align=\"center\" <span style=\"font-size:22pt;\">Failed to fetch changelog... Error: %1</span></p>"
-msgstr "<p align=\"center\" <span style=\"font-size:22pt;\">Değişiklik kayıtları alınamadı... Hata: %1</span></p>"
+msgid "<p align=\"center\"><span style=\"font-size:22pt;\">Failed to fetch changelog... Error: %1</span></p>"
+msgstr ""
 
 #: src/launcher/updater/v2/Checker.cpp:262
 #, qt-format
@@ -7779,11 +7789,6 @@ msgctxt "WorldListPage|"
 msgid "Manage datapacks inside the world."
 msgstr "Dünyanın içindeki veri paketlerini yönet."
 
-#: src/launcher/ui/pages/instance/WorldListPage.h:44
-msgctxt "WorldListPage|"
-msgid "Worlds"
-msgstr "Dünyalar"
-
 #: src/launcher/ui/pages/instance/WorldListPage.cpp:109
 msgctxt "WorldListPage|"
 msgid "Context menu"
@@ -7864,6 +7869,11 @@ msgstr "Kopya için yeni bir isim girin."
 msgctxt "WorldListPage|"
 msgid "Enter a new world name."
 msgstr "Yeni bir dünya adı yazın."
+
+#: src/launcher/ui/pages/instance/WorldListPage.h:44
+msgctxt "WorldListPage|"
+msgid "Worlds"
+msgstr "Dünyalar"
 
 #: src/launcher/minecraft/auth/steps/XboxAuthorizationStep.cpp:20
 #, qt-format
