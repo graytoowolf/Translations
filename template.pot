@@ -2212,7 +2212,7 @@ msgctxt "InstanceSettingsPage|"
 msgid "Select a Java version"
 msgstr ""
 
-#: src/launcher/ui/pages/instance/InstanceSettingsPage.cpp:367
+#: src/launcher/ui/pages/instance/InstanceSettingsPage.cpp:368
 msgctxt "InstanceSettingsPage|"
 msgid "Find Java executable"
 msgstr ""
@@ -2287,9 +2287,284 @@ msgctxt "JVisualVM|"
 msgid "Profiler aborted"
 msgstr ""
 
-#: src/launcher/java/JavaInstallList.cpp:146
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:30
+msgctxt "JavaDownloadDialog|"
+msgid "Download Java"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:45
+msgctxt "JavaDownloadDialog|"
+msgid "Provider"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:57
+msgctxt "JavaDownloadDialog|"
+msgid "Version"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:64
+msgctxt "JavaDownloadDialog|"
+msgid "Build"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:75
+msgctxt "JavaDownloadDialog|"
+msgid "Select a Java provider, version, and build to download."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:93
+msgctxt "JavaDownloadDialog|"
+msgid "Download"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:97
+msgctxt "JavaDownloadDialog|"
+msgid "Cancel"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:130
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Loading versions for %1..."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:145
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Loading builds for %1..."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:159
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid ""
+"Ready to download: %1\n"
+"Version: %2\n"
+"Platform: %3\n"
+"Checksum: %4"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:166
+msgctxt "JavaDownloadDialog|"
+msgid "None"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:166
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Yes (%1)"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:176
+msgctxt "JavaDownloadDialog|"
+msgid "Fetch Java versions"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:187
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Failed to parse version list: %1"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:191
+msgctxt "JavaDownloadDialog|"
+msgid "Failed to parse version list."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:207
+msgctxt "JavaDownloadDialog|"
+msgid "Select a version."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:209
+msgctxt "JavaDownloadDialog|"
+msgid "No versions available for this provider."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:215
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Failed to load versions: %1"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:227
+msgctxt "JavaDownloadDialog|"
+msgid "Fetch Java runtime details"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:238
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Failed to parse runtime details: %1"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:242
+msgctxt "JavaDownloadDialog|"
+msgid "Failed to parse runtime details."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:259
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "No builds available for your platform (%1)."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:262
+msgctxt "JavaDownloadDialog|"
+msgid "Select a build to download."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:269
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Failed to load runtime details: %1"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:294
+msgctxt "JavaDownloadDialog|"
+msgid "Already Installed"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:295
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid ""
+"This Java version appears to be already installed at:\n"
+"%1\n"
+"\n"
+"Do you want to reinstall it?"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:328
+msgctxt "JavaDownloadDialog|"
+msgid "Java installed successfully!"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:330
+msgctxt "JavaDownloadDialog|"
+msgid "Download Complete"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:331
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid ""
+"Java has been downloaded and installed successfully.\n"
+"\n"
+"Java binary: %1"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:339
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Download failed: %1"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:345
+msgctxt "JavaDownloadDialog|"
+msgid "Download Failed"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:346
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid ""
+"Failed to download Java:\n"
+"%1"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:39
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Downloading %1..."
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:48
+#: src/launcher/java/download/JavaDownloadTask.cpp:161
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Failed to create target directory: %1"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:52
+msgctxt "JavaDownloadTask|"
+msgid "Java download"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:87
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Failed to download Java: %1"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:92
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Extracting %1..."
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:113
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Unsupported archive format: %1"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:122
+msgctxt "JavaDownloadTask|"
+msgid "Failed to extract Java archive."
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:143
+msgctxt "JavaDownloadTask|"
+msgid "Could not find java binary in extracted archive."
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:158
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Downloading manifest for %1..."
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:165
+msgctxt "JavaDownloadTask|"
+msgid "Java manifest download"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:190
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Failed to parse Java manifest: %1"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:196
+msgctxt "JavaDownloadTask|"
+msgid "Failed to parse Java manifest."
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:213
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Downloading %1 files..."
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:214
+msgctxt "JavaDownloadTask|"
+msgid "Java runtime files"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:274
+msgctxt "JavaDownloadTask|"
+msgid "Could not find java binary in downloaded runtime."
+msgstr ""
+
+#: src/launcher/java/JavaInstallList.cpp:148
 msgctxt "JavaListLoadTask|"
 msgid "Detecting Java installations..."
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:39
+msgctxt "JavaPage|"
+msgid "Settings"
 msgstr ""
 
 #: src/launcher/ui/pages/global/JavaPage.ui:45
@@ -2347,27 +2622,86 @@ msgctxt "JavaPage|"
 msgid "Test"
 msgstr ""
 
+#: src/launcher/ui/pages/global/JavaPage.ui:245
+msgctxt "JavaPage|"
+msgid "Installations"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:251
+msgctxt "JavaPage|"
+msgid "Installed Java Runtimes"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:264
+msgctxt "JavaPage|"
+msgid "Version"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:269
+msgctxt "JavaPage|"
+msgid "Vendor"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:274
+msgctxt "JavaPage|"
+msgid "Path"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:284
+msgctxt "JavaPage|"
+msgid "Download Java..."
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:291
+msgctxt "JavaPage|"
+msgid "Refresh"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:298
+msgctxt "JavaPage|"
+msgid "Remove"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:318
+msgctxt "JavaPage|"
+msgid "Use Selected"
+msgstr ""
+
 #: src/launcher/ui/pages/global/JavaPage.h:42
 msgctxt "JavaPage|"
 msgid "Java"
 msgstr ""
 
-#: src/launcher/ui/pages/global/JavaPage.cpp:112
+#: src/launcher/ui/pages/global/JavaPage.cpp:124
 msgctxt "JavaPage|"
 msgid "Select a Java version"
 msgstr ""
 
-#: src/launcher/ui/pages/global/JavaPage.cpp:125
+#: src/launcher/ui/pages/global/JavaPage.cpp:138
 msgctxt "JavaPage|"
 msgid "Find Java executable"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:156
+#: src/launcher/ui/pages/global/JavaPage.cpp:204
+msgctxt "JavaPage|"
+msgid "Remove Java Installation"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.cpp:205
+#, qt-format
+msgctxt "JavaPage|"
+msgid ""
+"Are you sure you want to remove this Java installation?\n"
+"\n"
+"%1"
+msgstr ""
+
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:166
 msgctxt "JavaSettingsWidget|"
 msgid "No Java version selected"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:157
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:167
 #, qt-format
 msgctxt "JavaSettingsWidget|"
 msgid ""
@@ -2378,44 +2712,54 @@ msgid ""
 "You can change the Java version in the settings later.\n"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:270
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:280
 msgctxt "JavaSettingsWidget|"
 msgid "Find Java executable"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:430
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:460
 msgctxt "JavaSettingsWidget|"
 msgid "Memory"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:431
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:461
 msgctxt "JavaSettingsWidget|"
 msgid "The maximum amount of memory Minecraft is allowed to use."
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:432
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:462
 msgctxt "JavaSettingsWidget|"
 msgid "Minimum memory allocation:"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:433
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:463
 msgctxt "JavaSettingsWidget|"
 msgid "Maximum memory allocation:"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:434
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:464
 msgctxt "JavaSettingsWidget|"
 msgid "The amount of memory Minecraft is started with."
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:435
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:465
 msgctxt "JavaSettingsWidget|"
 msgid "The amount of memory available to store loaded Java classes."
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:436
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:466
 msgctxt "JavaSettingsWidget|"
 msgid "Browse"
+msgstr ""
+
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:467
+msgctxt "JavaSettingsWidget|"
+msgid "Download Java..."
+msgstr ""
+
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:468
+msgctxt "JavaSettingsWidget|"
+msgid "Download and install a Java runtime"
 msgstr ""
 
 #: src/launcher/ui/setupwizard/JavaWizardPage.cpp:94
@@ -5856,7 +6200,7 @@ msgctxt "QObject|"
 msgid "Unknown format version!"
 msgstr ""
 
-#: src/launcher/meta/BaseEntity.cpp:166
+#: src/launcher/meta/BaseEntity.cpp:165
 #, qt-format
 msgctxt "QObject|"
 msgid "Download of meta file %1"
@@ -5941,7 +6285,7 @@ msgid "<br />Warnings:<br /><font color=\"orange\">%1</font>"
 msgstr ""
 
 #: src/launcher/JavaCommon.cpp:46
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:327
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:357
 msgctxt "QObject|"
 msgid "Java test success"
 msgstr ""
@@ -5953,7 +6297,7 @@ msgid ""
 msgstr ""
 
 #: src/launcher/JavaCommon.cpp:56 src/launcher/JavaCommon.cpp:65
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:327
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:357
 msgctxt "QObject|"
 msgid "Java test failure"
 msgstr ""
@@ -6093,22 +6437,22 @@ msgctxt "QObject|"
 msgid "Dark"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:290
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:320
 msgctxt "QObject|"
 msgid "The specified file either doesn't exist or is not a proper executable."
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:295
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:325
 msgctxt "QObject|"
 msgid "The specified java binary didn't start properly.<br />"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:307
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:337
 msgctxt "QObject|"
 msgid "The specified java binary returned unexpected results:<br />"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:318
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:348
 #, qt-format
 msgctxt "QObject|"
 msgid ""
@@ -7799,67 +8143,77 @@ msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:84
 msgctxt "VersionProxyModel|"
-msgid "Architecture"
+msgid "Vendor"
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:86
 msgctxt "VersionProxyModel|"
-msgid "Path"
+msgid "Architecture"
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:88
 msgctxt "VersionProxyModel|"
-msgid "Released"
+msgid "Path"
 msgstr ""
 
-#: src/launcher/VersionProxyModel.cpp:96
+#: src/launcher/VersionProxyModel.cpp:90
 msgctxt "VersionProxyModel|"
-msgid "The name of the version."
+msgid "Released"
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:98
 msgctxt "VersionProxyModel|"
-msgid "Minecraft version"
+msgid "The name of the version."
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:100
 msgctxt "VersionProxyModel|"
-msgid "The version's branch"
+msgid "Minecraft version"
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:102
 msgctxt "VersionProxyModel|"
-msgid "The version's type"
+msgid "The version's branch"
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:104
 msgctxt "VersionProxyModel|"
-msgid "CPU Architecture"
+msgid "The version's type"
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:106
 msgctxt "VersionProxyModel|"
-msgid "Filesystem path to this version"
+msgid "The vendor of this version"
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:108
 msgctxt "VersionProxyModel|"
+msgid "CPU Architecture"
+msgstr ""
+
+#: src/launcher/VersionProxyModel.cpp:110
+msgctxt "VersionProxyModel|"
+msgid "Filesystem path to this version"
+msgstr ""
+
+#: src/launcher/VersionProxyModel.cpp:112
+msgctxt "VersionProxyModel|"
 msgid "Release date of this version"
 msgstr ""
 
-#: src/launcher/VersionProxyModel.cpp:133
+#: src/launcher/VersionProxyModel.cpp:137
 #, qt-format
 msgctxt "VersionProxyModel|"
 msgid "%1 (installed)"
 msgstr ""
 
-#: src/launcher/VersionProxyModel.cpp:164
+#: src/launcher/VersionProxyModel.cpp:170
 msgctxt "VersionProxyModel|"
 msgid "Recommended"
 msgstr ""
 
-#: src/launcher/VersionProxyModel.cpp:171
-#: src/launcher/VersionProxyModel.cpp:176
+#: src/launcher/VersionProxyModel.cpp:177
+#: src/launcher/VersionProxyModel.cpp:182
 msgctxt "VersionProxyModel|"
 msgid "Latest"
 msgstr ""
