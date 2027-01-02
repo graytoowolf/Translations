@@ -13,7 +13,7 @@ msgstr ""
 "Project-Id-Version: miniskins\n"
 "Language-Team: Macedonian\n"
 "Language: mk_MK\n"
-"PO-Revision-Date: 2026-12-11 14:16\n"
+"PO-Revision-Date: 2027-01-02 10:48\n"
 
 #: src/launcher/modplatform/atlauncher/ATLPackInstallTask.cpp:95
 msgctxt "ATLauncher::PackInstallTask|"
@@ -783,11 +783,6 @@ msgctxt "AtlPage|"
 msgid "Search and filter ..."
 msgstr "Пребарајте и филтрирајте ..."
 
-#: src/launcher/ui/pages/modplatform/atlauncher/AtlPage.h:45
-msgctxt "AtlPage|"
-msgid "ATLauncher"
-msgstr ""
-
 #: src/launcher/ui/pages/modplatform/atlauncher/AtlPage.cpp:160
 #, qt-format
 msgctxt "AtlPage|"
@@ -807,6 +802,11 @@ msgstr ""
 #: src/launcher/ui/pages/modplatform/atlauncher/AtlPage.cpp:194
 msgctxt "AtlPage|"
 msgid "Installing"
+msgstr ""
+
+#: src/launcher/ui/pages/modplatform/atlauncher/AtlPage.h:45
+msgctxt "AtlPage|"
+msgid "ATLauncher"
 msgstr ""
 
 #: src/launcher/minecraft/auth/flows/AuthFlow.cpp:20
@@ -2158,7 +2158,7 @@ msgctxt "InstanceSettingsPage|"
 msgid "Select a Java version"
 msgstr ""
 
-#: src/launcher/ui/pages/instance/InstanceSettingsPage.cpp:367
+#: src/launcher/ui/pages/instance/InstanceSettingsPage.cpp:368
 msgctxt "InstanceSettingsPage|"
 msgid "Find Java executable"
 msgstr ""
@@ -2231,9 +2231,278 @@ msgctxt "JVisualVM|"
 msgid "Profiler aborted"
 msgstr ""
 
-#: src/launcher/java/JavaInstallList.cpp:146
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:30
+msgctxt "JavaDownloadDialog|"
+msgid "Download Java"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:45
+msgctxt "JavaDownloadDialog|"
+msgid "Provider"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:57
+msgctxt "JavaDownloadDialog|"
+msgid "Version"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:64
+msgctxt "JavaDownloadDialog|"
+msgid "Build"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:75
+msgctxt "JavaDownloadDialog|"
+msgid "Select a Java provider, version, and build to download."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:93
+msgctxt "JavaDownloadDialog|"
+msgid "Download"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:97
+msgctxt "JavaDownloadDialog|"
+msgid "Cancel"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:130
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Loading versions for %1..."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:145
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Loading builds for %1..."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:159
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Ready to download: %1\n"
+"Version: %2\n"
+"Platform: %3\n"
+"Checksum: %4"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:166
+msgctxt "JavaDownloadDialog|"
+msgid "None"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:166
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Yes (%1)"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:176
+msgctxt "JavaDownloadDialog|"
+msgid "Fetch Java versions"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:187
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Failed to parse version list: %1"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:191
+msgctxt "JavaDownloadDialog|"
+msgid "Failed to parse version list."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:207
+msgctxt "JavaDownloadDialog|"
+msgid "Select a version."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:209
+msgctxt "JavaDownloadDialog|"
+msgid "No versions available for this provider."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:215
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Failed to load versions: %1"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:227
+msgctxt "JavaDownloadDialog|"
+msgid "Fetch Java runtime details"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:238
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Failed to parse runtime details: %1"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:242
+msgctxt "JavaDownloadDialog|"
+msgid "Failed to parse runtime details."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:259
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "No builds available for your platform (%1)."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:262
+msgctxt "JavaDownloadDialog|"
+msgid "Select a build to download."
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:269
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Failed to load runtime details: %1"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:294
+msgctxt "JavaDownloadDialog|"
+msgid "Already Installed"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:295
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "This Java version appears to be already installed at:\n"
+"%1\n\n"
+"Do you want to reinstall it?"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:328
+msgctxt "JavaDownloadDialog|"
+msgid "Java installed successfully!"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:330
+msgctxt "JavaDownloadDialog|"
+msgid "Download Complete"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:331
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Java has been downloaded and installed successfully.\n\n"
+"Java binary: %1"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:339
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Download failed: %1"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:345
+msgctxt "JavaDownloadDialog|"
+msgid "Download Failed"
+msgstr ""
+
+#: src/launcher/ui/dialogs/JavaDownloadDialog.cpp:346
+#, qt-format
+msgctxt "JavaDownloadDialog|"
+msgid "Failed to download Java:\n"
+"%1"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:39
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Downloading %1..."
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:48
+#: src/launcher/java/download/JavaDownloadTask.cpp:161
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Failed to create target directory: %1"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:52
+msgctxt "JavaDownloadTask|"
+msgid "Java download"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:87
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Failed to download Java: %1"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:92
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Extracting %1..."
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:113
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Unsupported archive format: %1"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:122
+msgctxt "JavaDownloadTask|"
+msgid "Failed to extract Java archive."
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:143
+msgctxt "JavaDownloadTask|"
+msgid "Could not find java binary in extracted archive."
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:158
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Downloading manifest for %1..."
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:165
+msgctxt "JavaDownloadTask|"
+msgid "Java manifest download"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:190
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Failed to parse Java manifest: %1"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:196
+msgctxt "JavaDownloadTask|"
+msgid "Failed to parse Java manifest."
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:213
+#, qt-format
+msgctxt "JavaDownloadTask|"
+msgid "Downloading %1 files..."
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:214
+msgctxt "JavaDownloadTask|"
+msgid "Java runtime files"
+msgstr ""
+
+#: src/launcher/java/download/JavaDownloadTask.cpp:274
+msgctxt "JavaDownloadTask|"
+msgid "Could not find java binary in downloaded runtime."
+msgstr ""
+
+#: src/launcher/java/JavaInstallList.cpp:148
 msgctxt "JavaListLoadTask|"
 msgid "Detecting Java installations..."
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:39
+msgctxt "JavaPage|"
+msgid "Settings"
 msgstr ""
 
 #: src/launcher/ui/pages/global/JavaPage.ui:45
@@ -2291,27 +2560,84 @@ msgctxt "JavaPage|"
 msgid "Test"
 msgstr ""
 
+#: src/launcher/ui/pages/global/JavaPage.ui:245
+msgctxt "JavaPage|"
+msgid "Installations"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:251
+msgctxt "JavaPage|"
+msgid "Installed Java Runtimes"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:264
+msgctxt "JavaPage|"
+msgid "Version"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:269
+msgctxt "JavaPage|"
+msgid "Vendor"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:274
+msgctxt "JavaPage|"
+msgid "Path"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:284
+msgctxt "JavaPage|"
+msgid "Download Java..."
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:291
+msgctxt "JavaPage|"
+msgid "Refresh"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:298
+msgctxt "JavaPage|"
+msgid "Remove"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.ui:318
+msgctxt "JavaPage|"
+msgid "Use Selected"
+msgstr ""
+
 #: src/launcher/ui/pages/global/JavaPage.h:42
 msgctxt "JavaPage|"
 msgid "Java"
 msgstr ""
 
-#: src/launcher/ui/pages/global/JavaPage.cpp:112
+#: src/launcher/ui/pages/global/JavaPage.cpp:124
 msgctxt "JavaPage|"
 msgid "Select a Java version"
 msgstr ""
 
-#: src/launcher/ui/pages/global/JavaPage.cpp:125
+#: src/launcher/ui/pages/global/JavaPage.cpp:138
 msgctxt "JavaPage|"
 msgid "Find Java executable"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:156
+#: src/launcher/ui/pages/global/JavaPage.cpp:204
+msgctxt "JavaPage|"
+msgid "Remove Java Installation"
+msgstr ""
+
+#: src/launcher/ui/pages/global/JavaPage.cpp:205
+#, qt-format
+msgctxt "JavaPage|"
+msgid "Are you sure you want to remove this Java installation?\n\n"
+"%1"
+msgstr ""
+
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:166
 msgctxt "JavaSettingsWidget|"
 msgid "No Java version selected"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:157
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:167
 #, qt-format
 msgctxt "JavaSettingsWidget|"
 msgid "You didn't select a Java version or selected something that doesn't work.\n"
@@ -2320,44 +2646,54 @@ msgid "You didn't select a Java version or selected something that doesn't work.
 "You can change the Java version in the settings later.\n"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:270
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:280
 msgctxt "JavaSettingsWidget|"
 msgid "Find Java executable"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:430
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:460
 msgctxt "JavaSettingsWidget|"
 msgid "Memory"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:431
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:461
 msgctxt "JavaSettingsWidget|"
 msgid "The maximum amount of memory Minecraft is allowed to use."
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:432
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:462
 msgctxt "JavaSettingsWidget|"
 msgid "Minimum memory allocation:"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:433
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:463
 msgctxt "JavaSettingsWidget|"
 msgid "Maximum memory allocation:"
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:434
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:464
 msgctxt "JavaSettingsWidget|"
 msgid "The amount of memory Minecraft is started with."
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:435
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:465
 msgctxt "JavaSettingsWidget|"
 msgid "The amount of memory available to store loaded Java classes."
 msgstr ""
 
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:436
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:466
 msgctxt "JavaSettingsWidget|"
 msgid "Browse"
+msgstr ""
+
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:467
+msgctxt "JavaSettingsWidget|"
+msgid "Download Java..."
+msgstr ""
+
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:468
+msgctxt "JavaSettingsWidget|"
+msgid "Download and install a Java runtime"
 msgstr ""
 
 #: src/launcher/ui/setupwizard/JavaWizardPage.cpp:94
@@ -3170,6 +3506,11 @@ msgctxt "LogPage|"
 msgid "Bottom"
 msgstr ""
 
+#: src/launcher/ui/pages/instance/LogPage.h:41
+msgctxt "LogPage|"
+msgid "Minecraft Log"
+msgstr ""
+
 #: src/launcher/ui/pages/instance/LogPage.cpp:254
 msgctxt "LogPage|"
 msgid "Log upload"
@@ -3188,11 +3529,6 @@ msgstr ""
 #: src/launcher/ui/pages/instance/LogPage.cpp:311
 msgctxt "LogPage|"
 msgid "Don't ask again"
-msgstr ""
-
-#: src/launcher/ui/pages/instance/LogPage.h:41
-msgctxt "LogPage|"
-msgid "Minecraft Log"
 msgstr ""
 
 #. Message displayed on instance exit
@@ -4262,6 +4598,11 @@ msgctxt "ModDownloadPage|"
 msgid "Search"
 msgstr ""
 
+#: src/launcher/ui/pages/instance/ModDownloadPage.h:59
+msgctxt "ModDownloadPage|"
+msgid "Download Mods"
+msgstr ""
+
 #: src/launcher/ui/pages/instance/ModDownloadPage.cpp:277
 msgctxt "ModDownloadPage|"
 msgid "Loading more mods..."
@@ -4380,11 +4721,6 @@ msgstr ""
 #: src/launcher/ui/pages/instance/ModDownloadPage.cpp:1002
 msgctxt "ModDownloadPage|"
 msgid "All mod downloads failed."
-msgstr ""
-
-#: src/launcher/ui/pages/instance/ModDownloadPage.h:59
-msgctxt "ModDownloadPage|"
-msgid "Download Mods"
 msgstr ""
 
 #: src/launcher/ui/pages/global/ModFilterPage.ui:14
@@ -4986,11 +5322,6 @@ msgctxt "ModrinthPage|"
 msgid "Version selected:"
 msgstr ""
 
-#: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.h:48
-msgctxt "ModrinthPage|"
-msgid "Modrinth"
-msgstr ""
-
 #: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp:39
 msgctxt "ModrinthPage|"
 msgid "Sort by relevance"
@@ -5024,6 +5355,11 @@ msgstr ""
 #: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.cpp:180
 msgctxt "ModrinthPage|"
 msgid "Loading..."
+msgstr ""
+
+#: src/launcher/ui/pages/modplatform/modrinth/ModrinthPage.h:48
+msgctxt "ModrinthPage|"
+msgid "Modrinth"
 msgstr ""
 
 #: src/launcher/net/NetJob.cpp:148
@@ -5516,248 +5852,6 @@ msgctxt "ProxyPage|"
 msgid "Proxy"
 msgstr ""
 
-#: src/launcher/meta/BaseEntity.cpp:166
-#, qt-format
-msgctxt "QObject|"
-msgid "Download of meta file %1"
-msgstr ""
-
-#: src/launcher/meta/JsonFormat.cpp:139 src/launcher/meta/JsonFormat.cpp:152
-#: src/launcher/meta/JsonFormat.cpp:165
-msgctxt "QObject|"
-msgid "Unknown format version!"
-msgstr ""
-
-#: src/launcher/MMCTime.cpp:31
-#, qt-format
-msgctxt "QObject|"
-msgid "%1m %2s"
-msgstr ""
-
-#: src/launcher/MMCTime.cpp:35
-#, qt-format
-msgctxt "QObject|"
-msgid "%1h %2m"
-msgstr ""
-
-#: src/launcher/MMCTime.cpp:37
-#, qt-format
-msgctxt "QObject|"
-msgid "%1d %2h %3m"
-msgstr ""
-
-#: src/launcher/tools/MCEditTool.cpp:31
-msgctxt "QObject|"
-msgid "Path is empty"
-msgstr ""
-
-#: src/launcher/tools/MCEditTool.cpp:37 src/launcher/tools/JProfiler.cpp:105
-msgctxt "QObject|"
-msgid "Path does not exist"
-msgstr ""
-
-#: src/launcher/tools/MCEditTool.cpp:42
-msgctxt "QObject|"
-msgid "Path does not seem to be a MCEdit path"
-msgstr ""
-
-#: src/launcher/tools/JProfiler.cpp:99 src/launcher/tools/JVisualVM.cpp:92
-msgctxt "QObject|"
-msgid "Empty path"
-msgstr ""
-
-#: src/launcher/tools/JProfiler.cpp:110
-msgctxt "QObject|"
-msgid "Invalid JProfiler install"
-msgstr ""
-
-#: src/launcher/tools/JVisualVM.cpp:98
-msgctxt "QObject|"
-msgid "Invalid path to JVisualVM"
-msgstr ""
-
-#: src/launcher/JavaCommon.cpp:10
-msgctxt "QObject|"
-msgid "You tried to manually set a JVM memory option (using \"-XX:PermSize\", \"-XX-MaxHeapSize\", \"-XX:InitialHeapSize\",  \"-Xmx\" or \"-Xms\").\n"
-"There are dedicated boxes for these in the settings (Java tab, in the Memory group at the top).\n"
-"This message will be displayed until you remove them from the JVM arguments."
-msgstr ""
-
-#: src/launcher/JavaCommon.cpp:15 src/launcher/JavaCommon.cpp:26
-msgctxt "QObject|"
-msgid "JVM arguments warning"
-msgstr ""
-
-#: src/launcher/JavaCommon.cpp:22
-msgctxt "QObject|"
-msgid "You tried to pass required java version argument to the JVM (using \"-version=xxx\"). This is not safe and will not be allowed.\n"
-"This message will be displayed until you remove this from the JVM arguments."
-msgstr ""
-
-#: src/launcher/JavaCommon.cpp:37
-#, qt-format
-msgctxt "QObject|"
-msgid "Java test succeeded!<br />Platform reported: %1<br />Java version reported: %2<br />Java vendor reported: %3<br />"
-msgstr ""
-
-#: src/launcher/JavaCommon.cpp:44
-#, qt-format
-msgctxt "QObject|"
-msgid "<br />Warnings:<br /><font color=\"orange\">%1</font>"
-msgstr ""
-
-#: src/launcher/JavaCommon.cpp:46
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:327
-msgctxt "QObject|"
-msgid "Java test success"
-msgstr ""
-
-#: src/launcher/JavaCommon.cpp:54
-msgctxt "QObject|"
-msgid "The specified java binary didn't work with the arguments you provided:<br />"
-msgstr ""
-
-#: src/launcher/JavaCommon.cpp:56 src/launcher/JavaCommon.cpp:65
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:327
-msgctxt "QObject|"
-msgid "Java test failure"
-msgstr ""
-
-#: src/launcher/JavaCommon.cpp:62
-msgctxt "QObject|"
-msgid "The specified java binary didn't work.<br />You should use the auto-detect feature, or set the path to the java executable.<br />"
-msgstr ""
-
-#: src/launcher/minecraft/auth/AccountData.cpp:440
-#, qt-format
-msgctxt "QObject|"
-msgid "No profile (%1)"
-msgstr ""
-
-#: src/launcher/minecraft/AssetsUtils.cpp:328
-#, qt-format
-msgctxt "QObject|"
-msgid "Assets for %1"
-msgstr ""
-
-#: src/launcher/minecraft/Component.cpp:250
-msgctxt "QObject|"
-msgid "Patch is not loaded yet."
-msgstr ""
-
-#: src/launcher/minecraft/MojangVersionFormat.cpp:154
-#, qt-format
-msgctxt "QObject|"
-msgid "processArguments is set to unknown value '%1'"
-msgstr ""
-
-#: src/launcher/minecraft/MojangVersionFormat.cpp:179
-#, qt-format
-msgctxt "QObject|"
-msgid "The 'minimumLauncherVersion' value of this version (%1) is higher than supported by %3 (%2). It might not work properly!"
-msgstr ""
-
-#: src/launcher/minecraft/MojangVersionFormat.cpp:299
-#, qt-format
-msgctxt "QObject|"
-msgid "Library %1 name is broken and cannot be processed."
-msgstr ""
-
-#: src/launcher/minecraft/ProfileUtils.cpp:51
-#, qt-format
-msgctxt "QObject|"
-msgid "Invalid order file version, expected %1"
-msgstr ""
-
-#: src/launcher/minecraft/ProfileUtils.cpp:96
-#: src/launcher/minecraft/ProfileUtils.cpp:149
-#, qt-format
-msgctxt "QObject|"
-msgid "Unable to open the version file %1: %2."
-msgstr ""
-
-#: src/launcher/minecraft/ProfileUtils.cpp:117
-#, qt-format
-msgctxt "QObject|"
-msgid "Unable to process the version file %1: %2 at line %3 column %4."
-msgstr ""
-
-#: src/launcher/minecraft/ProfileUtils.cpp:157
-#, qt-format
-msgctxt "QObject|"
-msgid "Unable to process the version file %1."
-msgstr ""
-
-#: src/launcher/minecraft/PackProfile.cpp:191
-#, qt-format
-msgctxt "QObject|"
-msgid "Invalid component file version, expected %1"
-msgstr ""
-
-#: src/launcher/minecraft/OneSixVersionFormat.cpp:162
-msgctxt "QObject|"
-msgid "Version file has both '+libraries' and 'libraries'. This is no longer supported."
-msgstr ""
-
-#: src/launcher/minecraft/OneSixVersionFormat.cpp:202
-msgctxt "QObject|"
-msgid "URL for the main jar could not be determined - Mojang removed the server that we used as fallback."
-msgstr ""
-
-#: src/launcher/minecraft/OneSixVersionFormat.cpp:235
-msgctxt "QObject|"
-msgid "Version file contains unsupported element 'tweakers'"
-msgstr ""
-
-#: src/launcher/minecraft/OneSixVersionFormat.cpp:239
-msgctxt "QObject|"
-msgid "Version file contains unsupported element '-libraries'"
-msgstr ""
-
-#: src/launcher/minecraft/OneSixVersionFormat.cpp:243
-msgctxt "QObject|"
-msgid "Version file contains unsupported element '-tweakers'"
-msgstr ""
-
-#: src/launcher/minecraft/OneSixVersionFormat.cpp:247
-msgctxt "QObject|"
-msgid "Version file contains unsupported element '-minecraftArguments'"
-msgstr ""
-
-#: src/launcher/minecraft/OneSixVersionFormat.cpp:251
-msgctxt "QObject|"
-msgid "Version file contains unsupported element '+minecraftArguments'"
-msgstr ""
-
-#: src/launcher/updater/v2/Plan.cpp:141
-#, qt-format
-msgctxt "QObject|"
-msgid "Build %1 describes the version for this installation (%2) in a way this version can't read."
-msgstr ""
-
-#: src/launcher/updater/v2/Plan.cpp:145
-#, qt-format
-msgctxt "QObject|"
-msgid "Build %1 has no version for this installation (%2)."
-msgstr ""
-
-#: src/launcher/updater/v2/Checker.cpp:77
-msgctxt "QObject|"
-msgid "not found"
-msgstr ""
-
-#: src/launcher/updater/v2/Checker.cpp:81
-#, qt-format
-msgctxt "QObject|"
-msgid "HTTP status %1"
-msgstr ""
-
-#: src/launcher/updater/v2/Checker.cpp:83
-#, qt-format
-msgctxt "QObject|"
-msgid "network error %1"
-msgstr ""
-
 #: src/launcher/updater/v2/SystemRequirements.cpp:448
 #, qt-format
 msgctxt "QObject|"
@@ -5847,6 +5941,301 @@ msgctxt "QObject|"
 msgid "Rollback failed!"
 msgstr ""
 
+#: src/launcher/updater/v2/Plan.cpp:141
+#, qt-format
+msgctxt "QObject|"
+msgid "Build %1 describes the version for this installation (%2) in a way this version can't read."
+msgstr ""
+
+#: src/launcher/updater/v2/Plan.cpp:145
+#, qt-format
+msgctxt "QObject|"
+msgid "Build %1 has no version for this installation (%2)."
+msgstr ""
+
+#: src/launcher/updater/v2/Checker.cpp:77
+msgctxt "QObject|"
+msgid "not found"
+msgstr ""
+
+#: src/launcher/updater/v2/Checker.cpp:81
+#, qt-format
+msgctxt "QObject|"
+msgid "HTTP status %1"
+msgstr ""
+
+#: src/launcher/updater/v2/Checker.cpp:83
+#, qt-format
+msgctxt "QObject|"
+msgid "network error %1"
+msgstr ""
+
+#: src/launcher/MMCTime.cpp:31
+#, qt-format
+msgctxt "QObject|"
+msgid "%1m %2s"
+msgstr ""
+
+#: src/launcher/MMCTime.cpp:35
+#, qt-format
+msgctxt "QObject|"
+msgid "%1h %2m"
+msgstr ""
+
+#: src/launcher/MMCTime.cpp:37
+#, qt-format
+msgctxt "QObject|"
+msgid "%1d %2h %3m"
+msgstr ""
+
+#: src/launcher/meta/JsonFormat.cpp:139 src/launcher/meta/JsonFormat.cpp:152
+#: src/launcher/meta/JsonFormat.cpp:165
+msgctxt "QObject|"
+msgid "Unknown format version!"
+msgstr ""
+
+#: src/launcher/meta/BaseEntity.cpp:165
+#, qt-format
+msgctxt "QObject|"
+msgid "Download of meta file %1"
+msgstr ""
+
+#: src/launcher/tools/JVisualVM.cpp:92 src/launcher/tools/JProfiler.cpp:99
+msgctxt "QObject|"
+msgid "Empty path"
+msgstr ""
+
+#: src/launcher/tools/JVisualVM.cpp:98
+msgctxt "QObject|"
+msgid "Invalid path to JVisualVM"
+msgstr ""
+
+#: src/launcher/tools/MCEditTool.cpp:31
+msgctxt "QObject|"
+msgid "Path is empty"
+msgstr ""
+
+#: src/launcher/tools/MCEditTool.cpp:37 src/launcher/tools/JProfiler.cpp:105
+msgctxt "QObject|"
+msgid "Path does not exist"
+msgstr ""
+
+#: src/launcher/tools/MCEditTool.cpp:42
+msgctxt "QObject|"
+msgid "Path does not seem to be a MCEdit path"
+msgstr ""
+
+#: src/launcher/tools/JProfiler.cpp:110
+msgctxt "QObject|"
+msgid "Invalid JProfiler install"
+msgstr ""
+
+#: src/launcher/DesktopIntegration_linux.cpp:60
+msgctxt "QObject|"
+msgid "This copy of MiniSkins is in a temporary folder."
+msgstr ""
+
+#: src/launcher/DesktopIntegration_linux.cpp:62
+#, qt-format
+msgctxt "QObject|"
+msgid "This copy of MiniSkins has no start script (%1)."
+msgstr ""
+
+#: src/launcher/JavaCommon.cpp:10
+msgctxt "QObject|"
+msgid "You tried to manually set a JVM memory option (using \"-XX:PermSize\", \"-XX-MaxHeapSize\", \"-XX:InitialHeapSize\",  \"-Xmx\" or \"-Xms\").\n"
+"There are dedicated boxes for these in the settings (Java tab, in the Memory group at the top).\n"
+"This message will be displayed until you remove them from the JVM arguments."
+msgstr ""
+
+#: src/launcher/JavaCommon.cpp:15 src/launcher/JavaCommon.cpp:26
+msgctxt "QObject|"
+msgid "JVM arguments warning"
+msgstr ""
+
+#: src/launcher/JavaCommon.cpp:22
+msgctxt "QObject|"
+msgid "You tried to pass required java version argument to the JVM (using \"-version=xxx\"). This is not safe and will not be allowed.\n"
+"This message will be displayed until you remove this from the JVM arguments."
+msgstr ""
+
+#: src/launcher/JavaCommon.cpp:37
+#, qt-format
+msgctxt "QObject|"
+msgid "Java test succeeded!<br />Platform reported: %1<br />Java version reported: %2<br />Java vendor reported: %3<br />"
+msgstr ""
+
+#: src/launcher/JavaCommon.cpp:44
+#, qt-format
+msgctxt "QObject|"
+msgid "<br />Warnings:<br /><font color=\"orange\">%1</font>"
+msgstr ""
+
+#: src/launcher/JavaCommon.cpp:46
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:357
+msgctxt "QObject|"
+msgid "Java test success"
+msgstr ""
+
+#: src/launcher/JavaCommon.cpp:54
+msgctxt "QObject|"
+msgid "The specified java binary didn't work with the arguments you provided:<br />"
+msgstr ""
+
+#: src/launcher/JavaCommon.cpp:56 src/launcher/JavaCommon.cpp:65
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:357
+msgctxt "QObject|"
+msgid "Java test failure"
+msgstr ""
+
+#: src/launcher/JavaCommon.cpp:62
+msgctxt "QObject|"
+msgid "The specified java binary didn't work.<br />You should use the auto-detect feature, or set the path to the java executable.<br />"
+msgstr ""
+
+#: src/launcher/minecraft/AssetsUtils.cpp:328
+#, qt-format
+msgctxt "QObject|"
+msgid "Assets for %1"
+msgstr ""
+
+#: src/launcher/minecraft/MojangVersionFormat.cpp:154
+#, qt-format
+msgctxt "QObject|"
+msgid "processArguments is set to unknown value '%1'"
+msgstr ""
+
+#: src/launcher/minecraft/MojangVersionFormat.cpp:179
+#, qt-format
+msgctxt "QObject|"
+msgid "The 'minimumLauncherVersion' value of this version (%1) is higher than supported by %3 (%2). It might not work properly!"
+msgstr ""
+
+#: src/launcher/minecraft/MojangVersionFormat.cpp:299
+#, qt-format
+msgctxt "QObject|"
+msgid "Library %1 name is broken and cannot be processed."
+msgstr ""
+
+#: src/launcher/minecraft/OneSixVersionFormat.cpp:162
+msgctxt "QObject|"
+msgid "Version file has both '+libraries' and 'libraries'. This is no longer supported."
+msgstr ""
+
+#: src/launcher/minecraft/OneSixVersionFormat.cpp:202
+msgctxt "QObject|"
+msgid "URL for the main jar could not be determined - Mojang removed the server that we used as fallback."
+msgstr ""
+
+#: src/launcher/minecraft/OneSixVersionFormat.cpp:235
+msgctxt "QObject|"
+msgid "Version file contains unsupported element 'tweakers'"
+msgstr ""
+
+#: src/launcher/minecraft/OneSixVersionFormat.cpp:239
+msgctxt "QObject|"
+msgid "Version file contains unsupported element '-libraries'"
+msgstr ""
+
+#: src/launcher/minecraft/OneSixVersionFormat.cpp:243
+msgctxt "QObject|"
+msgid "Version file contains unsupported element '-tweakers'"
+msgstr ""
+
+#: src/launcher/minecraft/OneSixVersionFormat.cpp:247
+msgctxt "QObject|"
+msgid "Version file contains unsupported element '-minecraftArguments'"
+msgstr ""
+
+#: src/launcher/minecraft/OneSixVersionFormat.cpp:251
+msgctxt "QObject|"
+msgid "Version file contains unsupported element '+minecraftArguments'"
+msgstr ""
+
+#: src/launcher/minecraft/auth/AccountData.cpp:440
+#, qt-format
+msgctxt "QObject|"
+msgid "No profile (%1)"
+msgstr ""
+
+#: src/launcher/minecraft/Component.cpp:250
+msgctxt "QObject|"
+msgid "Patch is not loaded yet."
+msgstr ""
+
+#: src/launcher/minecraft/ProfileUtils.cpp:51
+#, qt-format
+msgctxt "QObject|"
+msgid "Invalid order file version, expected %1"
+msgstr ""
+
+#: src/launcher/minecraft/ProfileUtils.cpp:96
+#: src/launcher/minecraft/ProfileUtils.cpp:149
+#, qt-format
+msgctxt "QObject|"
+msgid "Unable to open the version file %1: %2."
+msgstr ""
+
+#: src/launcher/minecraft/ProfileUtils.cpp:117
+#, qt-format
+msgctxt "QObject|"
+msgid "Unable to process the version file %1: %2 at line %3 column %4."
+msgstr ""
+
+#: src/launcher/minecraft/ProfileUtils.cpp:157
+#, qt-format
+msgctxt "QObject|"
+msgid "Unable to process the version file %1."
+msgstr ""
+
+#: src/launcher/minecraft/PackProfile.cpp:191
+#, qt-format
+msgctxt "QObject|"
+msgid "Invalid component file version, expected %1"
+msgstr ""
+
+#: src/launcher/ui/themes/BrightTheme.cpp:10
+msgctxt "QObject|"
+msgid "Bright"
+msgstr ""
+
+#: src/launcher/ui/themes/CustomTheme.cpp:142
+#, qt-format
+msgctxt "QObject|"
+msgid "Its stylesheet (%1) is outside of its folder."
+msgstr ""
+
+#: src/launcher/ui/themes/SystemTheme.cpp:17
+msgctxt "QObject|"
+msgid "System"
+msgstr ""
+
+#: src/launcher/ui/themes/DarkTheme.cpp:10
+msgctxt "QObject|"
+msgid "Dark"
+msgstr ""
+
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:320
+msgctxt "QObject|"
+msgid "The specified file either doesn't exist or is not a proper executable."
+msgstr ""
+
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:325
+msgctxt "QObject|"
+msgid "The specified java binary didn't start properly.<br />"
+msgstr ""
+
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:337
+msgctxt "QObject|"
+msgid "The specified java binary returned unexpected results:<br />"
+msgstr ""
+
+#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:348
+#, qt-format
+msgctxt "QObject|"
+msgid "Java test succeeded!<br />Platform reported: %1<br />Java version reported: %2<br />"
+msgstr ""
+
 #: src/launcher/ui/GuiUtil.cpp:42 src/launcher/ui/GuiUtil.cpp:53
 msgctxt "QObject|"
 msgid "Upload failed"
@@ -5866,64 +6255,6 @@ msgstr ""
 #, qt-format
 msgctxt "QObject|"
 msgid "The <a href=\"%1\">link to the uploaded log</a> has been placed in your clipboard."
-msgstr ""
-
-#: src/launcher/ui/themes/SystemTheme.cpp:17
-msgctxt "QObject|"
-msgid "System"
-msgstr ""
-
-#: src/launcher/ui/themes/BrightTheme.cpp:10
-msgctxt "QObject|"
-msgid "Bright"
-msgstr ""
-
-#: src/launcher/ui/themes/CustomTheme.cpp:142
-#, qt-format
-msgctxt "QObject|"
-msgid "Its stylesheet (%1) is outside of its folder."
-msgstr ""
-
-#: src/launcher/ui/themes/DarkTheme.cpp:10
-msgctxt "QObject|"
-msgid "Dark"
-msgstr ""
-
-#: src/launcher/ui/MainWindow.cpp:134
-#, qt-format
-msgctxt "QObject|"
-msgid "%1 (in use)"
-msgstr ""
-
-#: src/launcher/ui/pages/instance/ServersPage.cpp:32
-msgctxt "QObject|"
-msgid "Minecraft Server"
-msgstr ""
-
-#: src/launcher/ui/pages/modplatform/import_ftb/Model.cpp:278
-msgctxt "QObject|"
-msgid "Description is missing in the FTB App instance."
-msgstr ""
-
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:290
-msgctxt "QObject|"
-msgid "The specified file either doesn't exist or is not a proper executable."
-msgstr ""
-
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:295
-msgctxt "QObject|"
-msgid "The specified java binary didn't start properly.<br />"
-msgstr ""
-
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:307
-msgctxt "QObject|"
-msgid "The specified java binary returned unexpected results:<br />"
-msgstr ""
-
-#: src/launcher/ui/widgets/JavaSettingsWidget.cpp:318
-#, qt-format
-msgctxt "QObject|"
-msgid "Java test succeeded!<br />Platform reported: %1<br />Java version reported: %2<br />"
 msgstr ""
 
 #: src/launcher/ui/dialogs/UpdateDialog.cpp:114
@@ -5963,15 +6294,20 @@ msgctxt "QObject|About Credits"
 msgid "Patrons"
 msgstr ""
 
-#: src/launcher/DesktopIntegration_linux.cpp:60
+#: src/launcher/ui/pages/instance/ServersPage.cpp:32
 msgctxt "QObject|"
-msgid "This copy of MiniSkins is in a temporary folder."
+msgid "Minecraft Server"
 msgstr ""
 
-#: src/launcher/DesktopIntegration_linux.cpp:62
+#: src/launcher/ui/pages/modplatform/import_ftb/Model.cpp:278
+msgctxt "QObject|"
+msgid "Description is missing in the FTB App instance."
+msgstr ""
+
+#: src/launcher/ui/MainWindow.cpp:134
 #, qt-format
 msgctxt "QObject|"
-msgid "This copy of MiniSkins has no start script (%1)."
+msgid "%1 (in use)"
 msgstr ""
 
 #: src/launcher/minecraft/mod/ResourcePackFolderModel.cpp:10
@@ -7351,11 +7687,6 @@ msgctxt "VersionPage|"
 msgid "Install the NeoForge package."
 msgstr ""
 
-#: src/launcher/ui/pages/instance/VersionPage.h:38
-msgctxt "VersionPage|"
-msgid "Version"
-msgstr ""
-
 #: src/launcher/ui/pages/instance/VersionPage.cpp:164
 msgctxt "VersionPage|"
 msgid "Context menu"
@@ -7525,6 +7856,11 @@ msgctxt "VersionPage|"
 msgid "Error updating instance"
 msgstr ""
 
+#: src/launcher/ui/pages/instance/VersionPage.h:38
+msgctxt "VersionPage|"
+msgid "Version"
+msgstr ""
+
 #: src/launcher/VersionProxyModel.cpp:76
 msgctxt "VersionProxyModel|"
 msgid "Version"
@@ -7547,67 +7883,77 @@ msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:84
 msgctxt "VersionProxyModel|"
-msgid "Architecture"
+msgid "Vendor"
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:86
 msgctxt "VersionProxyModel|"
-msgid "Path"
+msgid "Architecture"
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:88
 msgctxt "VersionProxyModel|"
-msgid "Released"
+msgid "Path"
 msgstr ""
 
-#: src/launcher/VersionProxyModel.cpp:96
+#: src/launcher/VersionProxyModel.cpp:90
 msgctxt "VersionProxyModel|"
-msgid "The name of the version."
+msgid "Released"
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:98
 msgctxt "VersionProxyModel|"
-msgid "Minecraft version"
+msgid "The name of the version."
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:100
 msgctxt "VersionProxyModel|"
-msgid "The version's branch"
+msgid "Minecraft version"
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:102
 msgctxt "VersionProxyModel|"
-msgid "The version's type"
+msgid "The version's branch"
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:104
 msgctxt "VersionProxyModel|"
-msgid "CPU Architecture"
+msgid "The version's type"
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:106
 msgctxt "VersionProxyModel|"
-msgid "Filesystem path to this version"
+msgid "The vendor of this version"
 msgstr ""
 
 #: src/launcher/VersionProxyModel.cpp:108
 msgctxt "VersionProxyModel|"
+msgid "CPU Architecture"
+msgstr ""
+
+#: src/launcher/VersionProxyModel.cpp:110
+msgctxt "VersionProxyModel|"
+msgid "Filesystem path to this version"
+msgstr ""
+
+#: src/launcher/VersionProxyModel.cpp:112
+msgctxt "VersionProxyModel|"
 msgid "Release date of this version"
 msgstr ""
 
-#: src/launcher/VersionProxyModel.cpp:133
+#: src/launcher/VersionProxyModel.cpp:137
 #, qt-format
 msgctxt "VersionProxyModel|"
 msgid "%1 (installed)"
 msgstr ""
 
-#: src/launcher/VersionProxyModel.cpp:164
+#: src/launcher/VersionProxyModel.cpp:170
 msgctxt "VersionProxyModel|"
 msgid "Recommended"
 msgstr ""
 
-#: src/launcher/VersionProxyModel.cpp:171
-#: src/launcher/VersionProxyModel.cpp:176
+#: src/launcher/VersionProxyModel.cpp:177
+#: src/launcher/VersionProxyModel.cpp:182
 msgctxt "VersionProxyModel|"
 msgid "Latest"
 msgstr ""
